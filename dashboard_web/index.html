@@ -1,0 +1,1192 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tableau de bord MEAL — Programme de Protection (GRI)</title>
+<style>
+  :root {
+    color-scheme: light;
+    --surface-0: #f9f9f7;
+    --surface-1: #fcfcfb;
+    --surface-2: #f4f3f0;
+    --text-primary: #0b0b0b;
+    --text-secondary: #52514e;
+    --text-muted: #898781;
+    --grid: #e1e0d9;
+    --baseline: #c3c2b7;
+    --border: rgba(11,11,11,0.10);
+    --series-blue: #2a78d6;
+    --series-green: #008300;
+    --series-magenta: #e87ba4;
+    --series-yellow: #eda100;
+    --series-aqua: #1baf7a;
+    --status-good: #0ca30c;
+    --status-warning: #fab219;
+    --status-serious: #ec835a;
+    --status-critical: #d03b3b;
+    --success-text: #006300;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:where(:not([data-theme="light"])) {
+      color-scheme: dark;
+      --surface-0: #0d0d0d;
+      --surface-1: #1a1a19;
+      --surface-2: #232322;
+      --text-primary: #ffffff;
+      --text-secondary: #c3c2b7;
+      --text-muted: #898781;
+      --grid: #2c2c2a;
+      --baseline: #383835;
+      --border: rgba(255,255,255,0.10);
+      --series-blue: #3987e5;
+      --series-green: #008300;
+      --series-magenta: #d55181;
+      --series-yellow: #c98500;
+      --series-aqua: #199e70;
+      --status-good: #0ca30c;
+      --status-warning: #fab219;
+      --status-serious: #ec835a;
+      --status-critical: #e66767;
+      --success-text: #0ca30c;
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --surface-0: #0d0d0d;
+    --surface-1: #1a1a19;
+    --surface-2: #232322;
+    --text-primary: #ffffff;
+    --text-secondary: #c3c2b7;
+    --text-muted: #898781;
+    --grid: #2c2c2a;
+    --baseline: #383835;
+    --border: rgba(255,255,255,0.10);
+    --series-blue: #3987e5;
+    --series-green: #008300;
+    --series-magenta: #d55181;
+    --series-yellow: #c98500;
+    --series-aqua: #199e70;
+    --status-critical: #e66767;
+    --success-text: #0ca30c;
+  }
+
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0; background: var(--surface-0); color: var(--text-primary);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    overflow-x: hidden;
+  }
+  .wrap { max-width: 1280px; margin: 0 auto; padding: 24px 20px 60px; }
+
+  header.top {
+    background: linear-gradient(135deg, #1c2b45, #22406e);
+    color: #fff; padding: 28px 28px 22px; border-radius: 14px; margin-bottom: 20px;
+  }
+  header.top h1 { margin: 0 0 6px; font-size: 26px; font-weight: 700; }
+  header.top p { margin: 0; color: #b9cdf0; font-size: 13.5px; }
+  header.top .ref { color: #dbe6f8; font-size: 12.5px; margin-top: 10px; }
+
+  .toolbar {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 22px;
+  }
+  .toolbar label { font-size: 13px; color: var(--text-secondary); font-weight: 600; margin-right: 4px; }
+  .chip {
+    border: 1px solid var(--border); background: var(--surface-1); color: var(--text-secondary);
+    padding: 7px 14px; border-radius: 999px; font-size: 13px; cursor: pointer;
+    transition: background .12s, color .12s, border-color .12s;
+  }
+  .chip:hover { background: var(--surface-2); }
+  .chip.active { background: var(--series-blue); color: #fff; border-color: var(--series-blue); font-weight: 600; }
+  #themeToggle {
+    margin-left: auto; border: 1px solid var(--border); background: var(--surface-1);
+    color: var(--text-secondary); padding: 7px 14px; border-radius: 999px; font-size: 13px; cursor: pointer;
+  }
+
+  .kpi-grid {
+    display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; margin-bottom: 26px;
+  }
+  @media (max-width: 1000px) { .kpi-grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 600px) { .kpi-grid { grid-template-columns: repeat(2, 1fr); } }
+  .tile {
+    background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px 16px; min-height: 92px; display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .tile .val { font-size: 26px; font-weight: 700; line-height: 1.1; }
+  .tile .lbl { font-size: 11.5px; color: var(--text-secondary); margin-top: 6px; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+  @media (max-width: 900px) { .grid2 { grid-template-columns: 1fr; } }
+
+  .card {
+    background: var(--surface-1); border: 1px solid var(--border); border-radius: 14px;
+    padding: 18px 20px 14px; margin-bottom: 16px;
+  }
+  .card h2 { font-size: 15px; margin: 0 0 2px; font-weight: 700; }
+  .card .sub { font-size: 12px; color: var(--text-muted); margin: 0 0 10px; }
+  .card .foot-link {
+    display: inline-block; margin-top: 8px; font-size: 12px; color: var(--series-blue);
+    cursor: pointer; background: none; border: none; padding: 0; text-decoration: underline;
+  }
+
+  svg.chart { width: 100%; height: auto; display: block; overflow: visible; }
+  .axis-label { fill: var(--text-muted); font-size: 10.5px; }
+  .grid-line { stroke: var(--grid); stroke-width: 1; }
+  .baseline { stroke: var(--baseline); stroke-width: 1; }
+  .bar-label { fill: var(--text-primary); font-size: 11px; font-weight: 600; }
+  .cat-label { fill: var(--text-secondary); font-size: 11.5px; }
+  .mark { cursor: pointer; }
+  .mark.dim { opacity: 0.28; }
+
+  .legend { display: flex; flex-wrap: wrap; gap: 14px; margin: 6px 0 12px; font-size: 12px; color: var(--text-secondary); }
+  .legend .item { display: flex; align-items: center; gap: 6px; }
+  .legend .swatch { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+
+  .tooltip {
+    position: fixed; pointer-events: none; background: var(--text-primary); color: var(--surface-1);
+    font-size: 12px; padding: 6px 10px; border-radius: 6px; opacity: 0; transform: translate(-50%, -120%);
+    transition: opacity .08s; z-index: 50; white-space: nowrap;
+  }
+  .tooltip.show { opacity: 1; }
+
+  table.datatable { width: 100%; border-collapse: collapse; font-size: 12.5px; margin-top: 8px; }
+  table.datatable th, table.datatable td { padding: 6px 8px; border-bottom: 1px solid var(--grid); text-align: left; }
+  table.datatable th { color: var(--text-secondary); font-weight: 600; }
+  table.datatable td.num, table.datatable th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .hidden { display: none !important; }
+
+  .badge {
+    display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 11px; font-weight: 700;
+  }
+  .badge.good { background: rgba(12,163,12,0.14); color: var(--success-text); }
+  .badge.warn { background: rgba(250,178,25,0.16); color: #8a5a00; }
+  .badge.crit { background: rgba(208,59,59,0.14); color: var(--status-critical); }
+  @media (prefers-color-scheme: dark) { .badge.warn { color: var(--status-warning); } }
+  :root[data-theme="dark"] .badge.warn { color: var(--status-warning); }
+
+  .alert-box {
+    background: rgba(250,178,25,0.10); border: 1px solid rgba(250,178,25,0.35); border-radius: 12px;
+    padding: 14px 18px; font-size: 13px; color: var(--text-secondary); margin-bottom: 16px;
+  }
+  .alert-box b { color: var(--text-primary); }
+
+  footer { text-align: center; font-size: 11.5px; color: var(--text-muted); margin-top: 30px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <h1>Tableau de bord MEAL — Programme de Protection</h1>
+    <p>Global Relief International (GRI) — bénéficiaires, zones d'intervention, suivis trimestriels et sorties de programme</p>
+    <p class="ref">Données fictives et anonymisées (démonstration) · Date de référence : 18 juillet 2026 · Dernier trimestre complet : 2026-T2</p>
+  </header>
+
+  <div class="toolbar">
+    <label>Filtrer par zone :</label>
+    <div id="zoneChips"></div>
+    <button id="themeToggle" type="button">🌓 Thème</button>
+  </div>
+
+  <div class="kpi-grid" id="kpiGrid"></div>
+
+  <div class="grid2">
+    <div class="card">
+      <h2>Taux de sortie par zone</h2>
+      <p class="sub">Sorties cumulées / bénéficiaires enregistrés, par zone d'intervention</p>
+      <div id="legendZones" class="legend"></div>
+      <div id="chartTauxSortie"></div>
+      <button class="foot-link" data-toggle="tblTauxSortie">Voir en tableau</button>
+      <div id="tblTauxSortie" class="hidden"></div>
+    </div>
+    <div class="card">
+      <h2>Score de vulnérabilité moyen par zone</h2>
+      <p class="sub">Dernier score connu par bénéficiaire (0–100), moyenne par zone</p>
+      <div id="chartScoreVuln"></div>
+      <button class="foot-link" data-toggle="tblScoreVuln">Voir en tableau</button>
+      <div id="tblScoreVuln" class="hidden"></div>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h2>Évolution du taux de sortie volontaire par cohorte</h2>
+      <p class="sub">Toutes zones confondues · moyenne globale : <b id="avgVolLabel"></b>%</p>
+      <div id="chartCohorte"></div>
+      <button class="foot-link" data-toggle="tblCohorte">Voir en tableau</button>
+      <div id="tblCohorte" class="hidden"></div>
+    </div>
+    <div class="card">
+      <h2>Sorties volontaires vs involontaires</h2>
+      <p class="sub">Toutes zones confondues</p>
+      <div id="chartSorties"></div>
+      <button class="foot-link" data-toggle="tblSorties">Voir le détail des raisons</button>
+      <div id="tblSorties" class="hidden"></div>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h2>Segmentation par niveau de risque</h2>
+      <p class="sub" id="riskSub">Faible / Moyen / Élevé — dernier score de vulnérabilité connu</p>
+      <div id="chartRisque"></div>
+    </div>
+    <div class="card">
+      <h2>Durée moyenne de prise en charge par catégorie de vulnérabilité</h2>
+      <p class="sub">Toutes zones confondues, en mois</p>
+      <div id="chartDuree"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Alerte de conformité — trimestre en cours (2026-T3)</h2>
+    <div id="alertBox"></div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h2>Top 10 — meilleure progression</h2>
+      <p class="sub">Baisse du score de vulnérabilité sur les 3 derniers trimestres disponibles</p>
+      <div id="tblProgression"></div>
+    </div>
+    <div class="card">
+      <h2>Top 10 — aggravation la plus marquée</h2>
+      <p class="sub">Hausse du score de vulnérabilité sur les 3 derniers trimestres disponibles</p>
+      <div id="tblAggravation"></div>
+    </div>
+  </div>
+
+  <footer>
+    Programme de Protection — Global Relief International · Livrable de démonstration MEAL · Données 100% fictives et anonymisées
+  </footer>
+</div>
+
+<div class="tooltip" id="tooltip"></div>
+
+<script id="dashdata" type="application/json">
+{
+  "ref_date": "18 juillet 2026",
+  "total_beneficiaires": 300,
+  "actifs": 111,
+  "sorties_12m": 88,
+  "budget_moyen": 322400.0,
+  "chroniques": 135,
+  "chroniques_pct": 45.0,
+  "pct_femmes": 62.3,
+  "age_moyen": 35.4,
+  "pct_handicap": 17.0,
+  "per_zone": [
+    {
+      "zone": "Zone A - Site de déplacés (PDI)",
+      "zone_short": "Zone A (PDI)",
+      "nb_beneficiaires": 71,
+      "actifs": 29,
+      "clotures": 42,
+      "taux_sortie_pct": 59.2,
+      "score_vuln_moyen": 45.5,
+      "duree_moyenne_mois": 18.6,
+      "chroniques": 31,
+      "risque_eleve": 15,
+      "risque_moyen": 26,
+      "risque_faible": 30,
+      "nouveaux_12m": 15,
+      "budget_usd": 420000,
+      "population_cible": 11500
+    },
+    {
+      "zone": "Zone B - Zone urbaine",
+      "zone_short": "Zone B (urbaine)",
+      "nb_beneficiaires": 44,
+      "actifs": 17,
+      "clotures": 27,
+      "taux_sortie_pct": 61.4,
+      "score_vuln_moyen": 44.7,
+      "duree_moyenne_mois": 18.6,
+      "chroniques": 21,
+      "risque_eleve": 11,
+      "risque_moyen": 14,
+      "risque_faible": 19,
+      "nouveaux_12m": 5,
+      "budget_usd": 285000,
+      "population_cible": 8200
+    },
+    {
+      "zone": "Zone C - Camp de réfugiés",
+      "zone_short": "Zone C (réfugiés)",
+      "nb_beneficiaires": 84,
+      "actifs": 30,
+      "clotures": 54,
+      "taux_sortie_pct": 64.3,
+      "score_vuln_moyen": 45.0,
+      "duree_moyenne_mois": 17.8,
+      "chroniques": 34,
+      "risque_eleve": 17,
+      "risque_moyen": 29,
+      "risque_faible": 38,
+      "nouveaux_12m": 12,
+      "budget_usd": 510000,
+      "population_cible": 13400
+    },
+    {
+      "zone": "Zone D - Zone rurale",
+      "zone_short": "Zone D (rurale)",
+      "nb_beneficiaires": 46,
+      "actifs": 15,
+      "clotures": 31,
+      "taux_sortie_pct": 67.4,
+      "score_vuln_moyen": 43.1,
+      "duree_moyenne_mois": 22.1,
+      "chroniques": 27,
+      "risque_eleve": 9,
+      "risque_moyen": 17,
+      "risque_faible": 20,
+      "nouveaux_12m": 2,
+      "budget_usd": 165000,
+      "population_cible": 4300
+    },
+    {
+      "zone": "Zone E - Zone frontalière",
+      "zone_short": "Zone E (frontalière)",
+      "nb_beneficiaires": 55,
+      "actifs": 20,
+      "clotures": 35,
+      "taux_sortie_pct": 63.6,
+      "score_vuln_moyen": 48.2,
+      "duree_moyenne_mois": 18.5,
+      "chroniques": 22,
+      "risque_eleve": 9,
+      "risque_moyen": 28,
+      "risque_faible": 18,
+      "nouveaux_12m": 12,
+      "budget_usd": 232000,
+      "population_cible": 6100
+    }
+  ],
+  "cohortes": [
+    {
+      "cohorte_enregistrement": "2022-T1",
+      "total_beneficiaires": 14,
+      "sorties_volontaires": 11,
+      "taux_sortie_volontaire_pct": 78.6
+    },
+    {
+      "cohorte_enregistrement": "2022-T2",
+      "total_beneficiaires": 20,
+      "sorties_volontaires": 9,
+      "taux_sortie_volontaire_pct": 45.0
+    },
+    {
+      "cohorte_enregistrement": "2022-T3",
+      "total_beneficiaires": 16,
+      "sorties_volontaires": 9,
+      "taux_sortie_volontaire_pct": 56.3
+    },
+    {
+      "cohorte_enregistrement": "2022-T4",
+      "total_beneficiaires": 14,
+      "sorties_volontaires": 6,
+      "taux_sortie_volontaire_pct": 42.9
+    },
+    {
+      "cohorte_enregistrement": "2023-T1",
+      "total_beneficiaires": 12,
+      "sorties_volontaires": 3,
+      "taux_sortie_volontaire_pct": 25.0
+    },
+    {
+      "cohorte_enregistrement": "2023-T2",
+      "total_beneficiaires": 16,
+      "sorties_volontaires": 7,
+      "taux_sortie_volontaire_pct": 43.8
+    },
+    {
+      "cohorte_enregistrement": "2023-T3",
+      "total_beneficiaires": 20,
+      "sorties_volontaires": 9,
+      "taux_sortie_volontaire_pct": 45.0
+    },
+    {
+      "cohorte_enregistrement": "2023-T4",
+      "total_beneficiaires": 14,
+      "sorties_volontaires": 2,
+      "taux_sortie_volontaire_pct": 14.3
+    },
+    {
+      "cohorte_enregistrement": "2024-T1",
+      "total_beneficiaires": 15,
+      "sorties_volontaires": 7,
+      "taux_sortie_volontaire_pct": 46.7
+    },
+    {
+      "cohorte_enregistrement": "2024-T2",
+      "total_beneficiaires": 26,
+      "sorties_volontaires": 10,
+      "taux_sortie_volontaire_pct": 38.5
+    },
+    {
+      "cohorte_enregistrement": "2024-T3",
+      "total_beneficiaires": 31,
+      "sorties_volontaires": 13,
+      "taux_sortie_volontaire_pct": 41.9
+    },
+    {
+      "cohorte_enregistrement": "2024-T4",
+      "total_beneficiaires": 20,
+      "sorties_volontaires": 4,
+      "taux_sortie_volontaire_pct": 20.0
+    },
+    {
+      "cohorte_enregistrement": "2025-T1",
+      "total_beneficiaires": 20,
+      "sorties_volontaires": 5,
+      "taux_sortie_volontaire_pct": 25.0
+    },
+    {
+      "cohorte_enregistrement": "2025-T2",
+      "total_beneficiaires": 13,
+      "sorties_volontaires": 3,
+      "taux_sortie_volontaire_pct": 23.1
+    },
+    {
+      "cohorte_enregistrement": "2025-T3",
+      "total_beneficiaires": 17,
+      "sorties_volontaires": 3,
+      "taux_sortie_volontaire_pct": 17.6
+    },
+    {
+      "cohorte_enregistrement": "2025-T4",
+      "total_beneficiaires": 18,
+      "sorties_volontaires": 2,
+      "taux_sortie_volontaire_pct": 11.1
+    },
+    {
+      "cohorte_enregistrement": "2026-T1",
+      "total_beneficiaires": 14,
+      "sorties_volontaires": 0,
+      "taux_sortie_volontaire_pct": 0.0
+    }
+  ],
+  "moyenne_sortie_volontaire": 33.8,
+  "proportion_sorties": [
+    {
+      "type_sortie": "Volontaire",
+      "nb_sorties": 103,
+      "proportion_pct": 54.5
+    },
+    {
+      "type_sortie": "Involontaire",
+      "nb_sorties": 86,
+      "proportion_pct": 45.5
+    }
+  ],
+  "raisons_sortie": [
+    {
+      "type_sortie": "Involontaire",
+      "raison_sortie": "Fin de l'assistance (critères d'éligibilité non remplis)",
+      "nb": 29
+    },
+    {
+      "type_sortie": "Involontaire",
+      "raison_sortie": "Abandon du suivi / perte de contact",
+      "nb": 21
+    },
+    {
+      "type_sortie": "Involontaire",
+      "raison_sortie": "Transfert vers un autre partenaire humanitaire",
+      "nb": 19
+    },
+    {
+      "type_sortie": "Involontaire",
+      "raison_sortie": "Décès du bénéficiaire",
+      "nb": 17
+    },
+    {
+      "type_sortie": "Volontaire",
+      "raison_sortie": "Réunification familiale réalisée",
+      "nb": 34
+    },
+    {
+      "type_sortie": "Volontaire",
+      "raison_sortie": "Réinstallation réussie dans un pays tiers",
+      "nb": 26
+    },
+    {
+      "type_sortie": "Volontaire",
+      "raison_sortie": "Retour volontaire dans la zone d'origine",
+      "nb": 24
+    },
+    {
+      "type_sortie": "Volontaire",
+      "raison_sortie": "Autonomisation atteinte / cas résolu positivement",
+      "nb": 19
+    }
+  ],
+  "segmentation_risque": [
+    {
+      "categorie_risque": "Eleve",
+      "nb_beneficiaires": 61,
+      "proportion_pct": 20.3,
+      "dont_actifs": 18
+    },
+    {
+      "categorie_risque": "Moyen",
+      "nb_beneficiaires": 114,
+      "proportion_pct": 38.0,
+      "dont_actifs": 39
+    },
+    {
+      "categorie_risque": "Faible",
+      "nb_beneficiaires": 125,
+      "proportion_pct": 41.7,
+      "dont_actifs": 54
+    }
+  ],
+  "vuln_vs_duree": [
+    {
+      "categorie_vulnerabilite": "Séparation familiale",
+      "nb_beneficiaires": 26,
+      "duree_moyenne_mois": 21.8,
+      "duree_min_mois": 2.5,
+      "duree_max_mois": 42.4
+    },
+    {
+      "categorie_vulnerabilite": "Personne en situation de handicap",
+      "nb_beneficiaires": 32,
+      "duree_moyenne_mois": 21.6,
+      "duree_min_mois": 4.1,
+      "duree_max_mois": 51.4
+    },
+    {
+      "categorie_vulnerabilite": "Ménage dirigé par une femme",
+      "nb_beneficiaires": 51,
+      "duree_moyenne_mois": 20.8,
+      "duree_min_mois": 3.3,
+      "duree_max_mois": 54.3
+    },
+    {
+      "categorie_vulnerabilite": "Risque d'exploitation et abus (PEAS)",
+      "nb_beneficiaires": 35,
+      "duree_moyenne_mois": 19.1,
+      "duree_min_mois": 5.3,
+      "duree_max_mois": 40.3
+    },
+    {
+      "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+      "nb_beneficiaires": 31,
+      "duree_moyenne_mois": 18.7,
+      "duree_min_mois": 3.7,
+      "duree_max_mois": 48.0
+    },
+    {
+      "categorie_vulnerabilite": "Survivant(e) de violence basée sur le genre (VBG)",
+      "nb_beneficiaires": 26,
+      "duree_moyenne_mois": 18.6,
+      "duree_min_mois": 3.0,
+      "duree_max_mois": 50.7
+    },
+    {
+      "categorie_vulnerabilite": "Détresse psychosociale sévère",
+      "nb_beneficiaires": 37,
+      "duree_moyenne_mois": 16.8,
+      "duree_min_mois": 2.3,
+      "duree_max_mois": 49.1
+    },
+    {
+      "categorie_vulnerabilite": "Absence de documentation civile",
+      "nb_beneficiaires": 31,
+      "duree_moyenne_mois": 16.6,
+      "duree_min_mois": 3.7,
+      "duree_max_mois": 34.2
+    },
+    {
+      "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+      "nb_beneficiaires": 31,
+      "duree_moyenne_mois": 15.4,
+      "duree_min_mois": 2.0,
+      "duree_max_mois": 48.1
+    }
+  ],
+  "top10_progression": [
+    {
+      "id_beneficiaire": "BEN-0212",
+      "zone_intervention": "Zone E - Zone frontalière",
+      "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+      "score_debut": 67,
+      "score_fin": 34,
+      "baisse_score": 33
+    },
+    {
+      "id_beneficiaire": "BEN-0281",
+      "zone_intervention": "Zone D - Zone rurale",
+      "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+      "score_debut": 87,
+      "score_fin": 56,
+      "baisse_score": 31
+    },
+    {
+      "id_beneficiaire": "BEN-0186",
+      "zone_intervention": "Zone E - Zone frontalière",
+      "categorie_vulnerabilite": "Ménage dirigé par une femme",
+      "score_debut": 58,
+      "score_fin": 35,
+      "baisse_score": 23
+    },
+    {
+      "id_beneficiaire": "BEN-0110",
+      "zone_intervention": "Zone B - Zone urbaine",
+      "categorie_vulnerabilite": "Séparation familiale",
+      "score_debut": 77,
+      "score_fin": 55,
+      "baisse_score": 22
+    },
+    {
+      "id_beneficiaire": "BEN-0289",
+      "zone_intervention": "Zone D - Zone rurale",
+      "categorie_vulnerabilite": "Absence de documentation civile",
+      "score_debut": 32,
+      "score_fin": 10,
+      "baisse_score": 22
+    },
+    {
+      "id_beneficiaire": "BEN-0122",
+      "zone_intervention": "Zone A - Site de déplacés (PDI)",
+      "categorie_vulnerabilite": "Absence de documentation civile",
+      "score_debut": 23,
+      "score_fin": 7,
+      "baisse_score": 16
+    },
+    {
+      "id_beneficiaire": "BEN-0194",
+      "zone_intervention": "Zone C - Camp de réfugiés",
+      "categorie_vulnerabilite": "Séparation familiale",
+      "score_debut": 92,
+      "score_fin": 77,
+      "baisse_score": 15
+    },
+    {
+      "id_beneficiaire": "BEN-0178",
+      "zone_intervention": "Zone E - Zone frontalière",
+      "categorie_vulnerabilite": "Risque d'exploitation et abus (PEAS)",
+      "score_debut": 28,
+      "score_fin": 14,
+      "baisse_score": 14
+    },
+    {
+      "id_beneficiaire": "BEN-0268",
+      "zone_intervention": "Zone C - Camp de réfugiés",
+      "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+      "score_debut": 77,
+      "score_fin": 63,
+      "baisse_score": 14
+    },
+    {
+      "id_beneficiaire": "BEN-0231",
+      "zone_intervention": "Zone E - Zone frontalière",
+      "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+      "score_debut": 41,
+      "score_fin": 28,
+      "baisse_score": 13
+    }
+  ],
+  "top10_aggravation": [
+    {
+      "id_beneficiaire": "BEN-0072",
+      "zone_intervention": "Zone D - Zone rurale",
+      "categorie_vulnerabilite": "Survivant(e) de violence basée sur le genre (VBG)",
+      "score_debut": 39,
+      "score_fin": 53,
+      "hausse_score": 14
+    },
+    {
+      "id_beneficiaire": "BEN-0076",
+      "zone_intervention": "Zone A - Site de déplacés (PDI)",
+      "categorie_vulnerabilite": "Personne en situation de handicap",
+      "score_debut": 23,
+      "score_fin": 34,
+      "hausse_score": 11
+    },
+    {
+      "id_beneficiaire": "BEN-0038",
+      "zone_intervention": "Zone C - Camp de réfugiés",
+      "categorie_vulnerabilite": "Détresse psychosociale sévère",
+      "score_debut": 5,
+      "score_fin": 13,
+      "hausse_score": 8
+    },
+    {
+      "id_beneficiaire": "BEN-0100",
+      "zone_intervention": "Zone C - Camp de réfugiés",
+      "categorie_vulnerabilite": "Survivant(e) de violence basée sur le genre (VBG)",
+      "score_debut": 50,
+      "score_fin": 56,
+      "hausse_score": 6
+    },
+    {
+      "id_beneficiaire": "BEN-0162",
+      "zone_intervention": "Zone E - Zone frontalière",
+      "categorie_vulnerabilite": "Personne en situation de handicap",
+      "score_debut": 5,
+      "score_fin": 10,
+      "hausse_score": 5
+    },
+    {
+      "id_beneficiaire": "BEN-0004",
+      "zone_intervention": "Zone B - Zone urbaine",
+      "categorie_vulnerabilite": "Personne en situation de handicap",
+      "score_debut": 32,
+      "score_fin": 35,
+      "hausse_score": 3
+    },
+    {
+      "id_beneficiaire": "BEN-0133",
+      "zone_intervention": "Zone E - Zone frontalière",
+      "categorie_vulnerabilite": "Personne en situation de handicap",
+      "score_debut": 74,
+      "score_fin": 77,
+      "hausse_score": 3
+    },
+    {
+      "id_beneficiaire": "BEN-0167",
+      "zone_intervention": "Zone A - Site de déplacés (PDI)",
+      "categorie_vulnerabilite": "Ménage dirigé par une femme",
+      "score_debut": 55,
+      "score_fin": 58,
+      "hausse_score": 3
+    },
+    {
+      "id_beneficiaire": "BEN-0249",
+      "zone_intervention": "Zone C - Camp de réfugiés",
+      "categorie_vulnerabilite": "Absence de documentation civile",
+      "score_debut": 56,
+      "score_fin": 57,
+      "hausse_score": 1
+    },
+    {
+      "id_beneficiaire": "BEN-0274",
+      "zone_intervention": "Zone A - Site de déplacés (PDI)",
+      "categorie_vulnerabilite": "Survivant(e) de violence basée sur le genre (VBG)",
+      "score_debut": 76,
+      "score_fin": 77,
+      "hausse_score": 1
+    }
+  ],
+  "alerte_t3_par_zone": {
+    "Zone C - Camp de réfugiés": 22,
+    "Zone A - Site de déplacés (PDI)": 21,
+    "Zone B - Zone urbaine": 15,
+    "Zone E - Zone frontalière": 14,
+    "Zone D - Zone rurale": 12
+  },
+  "alerte_t3_total": 84
+}
+</script>
+
+<script>
+const DATA = JSON.parse(document.getElementById('dashdata').textContent);
+const tooltip = document.getElementById('tooltip');
+
+const ZONE_COLORS = {
+  "Zone A - Site de déplacés (PDI)": getVar('--series-blue'),
+  "Zone B - Zone urbaine": getVar('--series-green'),
+  "Zone C - Camp de réfugiés": getVar('--series-magenta'),
+  "Zone D - Zone rurale": getVar('--series-yellow'),
+  "Zone E - Zone frontalière": getVar('--series-aqua'),
+};
+function getVar(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+
+// ---------------- theme toggle ----------------
+const root = document.documentElement;
+document.getElementById('themeToggle').addEventListener('click', () => {
+  const cur = root.getAttribute('data-theme');
+  const next = cur === 'dark' ? 'light' : (cur === 'light' ? null : 'dark');
+  if (next) root.setAttribute('data-theme', next); else root.removeAttribute('data-theme');
+  renderAll();
+});
+
+// ---------------- zone filter ----------------
+let currentZone = null; // null = toutes zones
+const zoneChipsEl = document.getElementById('zoneChips');
+function buildChips() {
+  zoneChipsEl.innerHTML = '';
+  const all = document.createElement('span');
+  all.className = 'chip' + (currentZone === null ? ' active' : '');
+  all.textContent = 'Toutes zones';
+  all.onclick = () => { currentZone = null; renderAll(); };
+  zoneChipsEl.appendChild(all);
+  DATA.per_zone.forEach(z => {
+    const c = document.createElement('span');
+    c.className = 'chip' + (currentZone === z.zone ? ' active' : '');
+    c.textContent = z.zone_short;
+    c.onclick = () => { currentZone = z.zone; renderAll(); };
+    zoneChipsEl.appendChild(c);
+  });
+}
+
+// ---------------- toggle table views ----------------
+document.querySelectorAll('[data-toggle]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const el = document.getElementById(btn.dataset.toggle);
+    el.classList.toggle('hidden');
+    btn.textContent = el.classList.contains('hidden') ? btn.dataset.showText || 'Voir en tableau' : 'Masquer le tableau';
+  });
+});
+
+function showTooltip(evt, html) {
+  tooltip.innerHTML = html;
+  tooltip.style.left = evt.clientX + 'px';
+  tooltip.style.top = evt.clientY + 'px';
+  tooltip.classList.add('show');
+}
+function hideTooltip() { tooltip.classList.remove('show'); }
+
+const svgns = "http://www.w3.org/2000/svg";
+function el(tag, attrs) {
+  const e = document.createElementNS(svgns, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  return e;
+}
+
+// ============================================================
+// Horizontal bar chart
+// ============================================================
+function horizontalBar(container, data, opts) {
+  container.innerHTML = '';
+  const W = 560, labelW = opts.labelW || 118, padR = 54, rowH = 34, gap = 10;
+  const H = data.length * rowH + 20;
+  const maxVal = opts.maxVal || Math.max(...data.map(d => d.value)) * 1.18;
+  const chartW = W - labelW - padR;
+  const svg = el('svg', { class: 'chart', viewBox: `0 0 ${W} ${H}`, role: 'img',
+    'aria-label': opts.ariaLabel || '' });
+
+  // gridlines
+  const nTicks = 4;
+  for (let i = 0; i <= nTicks; i++) {
+    const x = labelW + (chartW * i / nTicks);
+    svg.appendChild(el('line', { x1: x, x2: x, y1: 4, y2: H - 16, class: 'grid-line' }));
+    const t = el('text', { x: x, y: H - 4, class: 'axis-label', 'text-anchor': 'middle' });
+    t.textContent = Math.round(maxVal * i / nTicks * 10) / 10 + (opts.suffix || '');
+    svg.appendChild(t);
+  }
+
+  data.forEach((d, i) => {
+    const y = i * rowH + 6;
+    const barH = rowH - gap;
+    const w = Math.max((d.value / maxVal) * chartW, 1);
+    const label = el('text', { x: labelW - 8, y: y + barH / 2 + 4, class: 'cat-label', 'text-anchor': 'end' });
+    label.textContent = d.label;
+    svg.appendChild(label);
+
+    const rect = el('rect', {
+      x: labelW, y: y, width: w, height: barH, rx: 4, fill: d.color, class: 'mark',
+      opacity: (opts.dimUnless && opts.dimUnless !== d.key) ? 0.28 : 1,
+    });
+    rect.addEventListener('mousemove', (evt) => showTooltip(evt, `<b>${d.label}</b><br>${opts.tooltipLabel || 'Valeur'} : ${d.value}${opts.suffix||''}`));
+    rect.addEventListener('mouseleave', hideTooltip);
+    svg.appendChild(rect);
+
+    const vlabel = el('text', { x: labelW + w + 6, y: y + barH / 2 + 4, class: 'bar-label' });
+    vlabel.textContent = d.value + (opts.suffix || '');
+    svg.appendChild(vlabel);
+  });
+
+  container.appendChild(svg);
+}
+
+// ============================================================
+// Vertical grouped bar (status colors)
+// ============================================================
+function verticalBar(container, data, opts) {
+  container.innerHTML = '';
+  const W = 480, H = 260, padL = 40, padB = 30, padT = 14, padR = 10;
+  const chartW = W - padL - padR, chartH = H - padT - padB;
+  const maxVal = opts.maxVal || Math.max(...data.map(d => d.value)) * 1.25;
+  const svg = el('svg', { class: 'chart', viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': opts.ariaLabel || '' });
+
+  const nTicks = 4;
+  for (let i = 0; i <= nTicks; i++) {
+    const y = padT + chartH - (chartH * i / nTicks);
+    svg.appendChild(el('line', { x1: padL, x2: W - padR, y1: y, y2: y, class: 'grid-line' }));
+    const t = el('text', { x: padL - 8, y: y + 3, class: 'axis-label', 'text-anchor': 'end' });
+    t.textContent = Math.round(maxVal * i / nTicks);
+    svg.appendChild(t);
+  }
+
+  const bw = chartW / data.length;
+  data.forEach((d, i) => {
+    const barW = bw * 0.5;
+    const x = padL + i * bw + (bw - barW) / 2;
+    const h = (d.value / maxVal) * chartH;
+    const y = padT + chartH - h;
+    const rect = el('rect', { x, y, width: barW, height: h, rx: 4, fill: d.color, class: 'mark' });
+    rect.addEventListener('mousemove', (evt) => showTooltip(evt, `<b>${d.label}</b><br>${opts.tooltipLabel||'Valeur'} : ${d.value}${opts.suffix||''}`));
+    rect.addEventListener('mouseleave', hideTooltip);
+    svg.appendChild(rect);
+    const vlabel = el('text', { x: x + barW / 2, y: y - 6, class: 'bar-label', 'text-anchor': 'middle' });
+    vlabel.textContent = d.value + (opts.suffix || '');
+    svg.appendChild(vlabel);
+    const cat = el('text', { x: x + barW / 2, y: H - padB + 16, class: 'cat-label', 'text-anchor': 'middle' });
+    cat.textContent = d.label;
+    svg.appendChild(cat);
+  });
+  svg.appendChild(el('line', { x1: padL, x2: W - padR, y1: padT + chartH, y2: padT + chartH, class: 'baseline' }));
+  container.appendChild(svg);
+}
+
+// ============================================================
+// Line chart with crosshair tooltip
+// ============================================================
+function lineChart(container, data, opts) {
+  container.innerHTML = '';
+  const W = 980, H = 260, padL = 38, padB = 46, padT = 14, padR = 16;
+  const chartW = W - padL - padR, chartH = H - padT - padB;
+  const maxVal = opts.maxVal || Math.max(...data.map(d => d.value)) * 1.2;
+  const svg = el('svg', { class: 'chart', viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': opts.ariaLabel || '' });
+
+  const nTicks = 4;
+  for (let i = 0; i <= nTicks; i++) {
+    const y = padT + chartH - (chartH * i / nTicks);
+    svg.appendChild(el('line', { x1: padL, x2: W - padR, y1: y, y2: y, class: 'grid-line' }));
+    const t = el('text', { x: padL - 8, y: y + 3, class: 'axis-label', 'text-anchor': 'end' });
+    t.textContent = Math.round(maxVal * i / nTicks);
+    svg.appendChild(t);
+  }
+
+  if (opts.avgLine != null) {
+    const y = padT + chartH - (opts.avgLine / maxVal) * chartH;
+    const dash = el('line', { x1: padL, x2: W - padR, y1: y, y2: y, stroke: getVar('--text-muted'), 'stroke-width': 1, 'stroke-dasharray': '5,4' });
+    svg.appendChild(dash);
+  }
+
+  const n = data.length;
+  const stepX = chartW / (n - 1);
+  const pts = data.map((d, i) => [padL + i * stepX, padT + chartH - (d.value / maxVal) * chartH]);
+
+  let pathD = 'M ' + pts.map(p => p.join(',')).join(' L ');
+  svg.appendChild(el('path', { d: pathD, fill: 'none', stroke: opts.color || getVar('--series-blue'), 'stroke-width': 2, 'stroke-linecap': 'round' }));
+
+  data.forEach((d, i) => {
+    const [x, y] = pts[i];
+    const c = el('circle', { cx: x, cy: y, r: 3.5, fill: opts.color || getVar('--series-blue'), stroke: getVar('--surface-1'), 'stroke-width': 1, class: 'mark' });
+    c.addEventListener('mousemove', (evt) => showTooltip(evt, `<b>${d.label}</b><br>${opts.tooltipLabel||'Valeur'} : ${d.value}${opts.suffix||''}`));
+    c.addEventListener('mouseleave', hideTooltip);
+    svg.appendChild(c);
+    if (i % 2 === 0 || n < 10) {
+      const t = el('text', { x, y: H - padB + 16, class: 'axis-label', 'text-anchor': 'middle',
+        transform: `rotate(35, ${x}, ${H - padB + 16})` });
+      t.textContent = d.label;
+      svg.appendChild(t);
+    }
+  });
+  svg.appendChild(el('line', { x1: padL, x2: W - padR, y1: padT + chartH, y2: padT + chartH, class: 'baseline' }));
+  container.appendChild(svg);
+}
+
+// ============================================================
+// Donut chart
+// ============================================================
+function donutChart(container, data, opts) {
+  container.innerHTML = '';
+  const size = 220, cx = 110, cy = 110, rOuter = 95, rInner = 58;
+  const total = data.reduce((s, d) => s + d.value, 0);
+  const svg = el('svg', { class: 'chart', viewBox: `0 0 ${size + 170} ${size}`, role: 'img', 'aria-label': opts.ariaLabel || '' });
+
+  let angle = -Math.PI / 2;
+  data.forEach(d => {
+    const frac = d.value / total;
+    const a0 = angle, a1 = angle + frac * 2 * Math.PI;
+    angle = a1;
+    const large = (a1 - a0) > Math.PI ? 1 : 0;
+    const x0 = cx + rOuter * Math.cos(a0), y0 = cy + rOuter * Math.sin(a0);
+    const x1 = cx + rOuter * Math.cos(a1), y1 = cy + rOuter * Math.sin(a1);
+    const xi0 = cx + rInner * Math.cos(a1), yi0 = cy + rInner * Math.sin(a1);
+    const xi1 = cx + rInner * Math.cos(a0), yi1 = cy + rInner * Math.sin(a0);
+    const d0 = `M ${x0},${y0} A ${rOuter},${rOuter} 0 ${large} 1 ${x1},${y1} L ${xi0},${yi0} A ${rInner},${rInner} 0 ${large} 0 ${xi1},${yi1} Z`;
+    const path = el('path', { d: d0, fill: d.color, class: 'mark', stroke: getVar('--surface-1'), 'stroke-width': 2 });
+    path.addEventListener('mousemove', (evt) => showTooltip(evt, `<b>${d.label}</b><br>${d.value} (${Math.round(d.value/total*1000)/10}%)`));
+    path.addEventListener('mouseleave', hideTooltip);
+    svg.appendChild(path);
+  });
+  const centerLabel = el('text', { x: cx, y: cy - 4, 'text-anchor': 'middle', class: 'bar-label', style: 'font-size:20px' });
+  centerLabel.textContent = total;
+  svg.appendChild(centerLabel);
+  const centerSub = el('text', { x: cx, y: cy + 14, 'text-anchor': 'middle', class: 'axis-label' });
+  centerSub.textContent = 'sorties';
+  svg.appendChild(centerSub);
+
+  // legend to the right
+  data.forEach((d, i) => {
+    const ly = 60 + i * 26;
+    svg.appendChild(el('rect', { x: size + 10, y: ly - 10, width: 12, height: 12, rx: 3, fill: d.color }));
+    const t = el('text', { x: size + 28, y: ly, class: 'cat-label' });
+    t.textContent = `${d.label} — ${Math.round(d.value/total*1000)/10}%`;
+    svg.appendChild(t);
+  });
+
+  container.appendChild(svg);
+}
+
+// ============================================================
+// Render functions per section
+// ============================================================
+function fmtNum(n) { return n.toLocaleString('fr-FR'); }
+
+function renderKPI() {
+  const zone = currentZone ? DATA.per_zone.find(z => z.zone === currentZone) : null;
+  const grid = document.getElementById('kpiGrid');
+  grid.innerHTML = '';
+  let tiles;
+  if (!zone) {
+    tiles = [
+      [fmtNum(DATA.actifs), 'Bénéficiaires actifs'],
+      [fmtNum(DATA.sorties_12m), 'Sorties (12 derniers mois)'],
+      [fmtNum(DATA.chroniques) + ' (' + DATA.chroniques_pct + '%)', 'Cas chroniques (≥18 mois)'],
+      [DATA.segmentation_risque[0].nb_beneficiaires, 'Bénéficiaires à risque élevé'],
+      [Math.round(DATA.budget_moyen/1000) + 'k$', 'Budget moyen alloué / zone'],
+      [DATA.pct_femmes + '%', 'Part de femmes'],
+    ];
+  } else {
+    tiles = [
+      [fmtNum(zone.actifs) + ' / ' + fmtNum(zone.nb_beneficiaires), 'Bénéficiaires actifs / total'],
+      [zone.taux_sortie_pct + '%', 'Taux de sortie'],
+      [fmtNum(zone.chroniques), 'Cas chroniques (≥18 mois)'],
+      [fmtNum(zone.risque_eleve), 'Bénéficiaires à risque élevé'],
+      [Math.round(zone.budget_usd/1000) + 'k$', 'Budget alloué'],
+      [zone.duree_moyenne_mois + ' mois', 'Durée moyenne de prise en charge'],
+    ];
+  }
+  tiles.forEach(([val, lbl]) => {
+    const div = document.createElement('div');
+    div.className = 'tile';
+    div.innerHTML = `<div class="val">${val}</div><div class="lbl">${lbl}</div>`;
+    grid.appendChild(div);
+  });
+}
+
+function renderLegendZones() {
+  const leg = document.getElementById('legendZones');
+  leg.innerHTML = '';
+  DATA.per_zone.forEach(z => {
+    const item = document.createElement('span');
+    item.className = 'item';
+    item.innerHTML = `<span class="swatch" style="background:${ZONE_COLORS[z.zone]}"></span>${z.zone_short}`;
+    leg.appendChild(item);
+  });
+}
+
+function renderTauxSortie() {
+  const sorted = [...DATA.per_zone].sort((a,b) => b.taux_sortie_pct - a.taux_sortie_pct);
+  const data = sorted.map(z => ({ key: z.zone, label: z.zone_short, value: z.taux_sortie_pct, color: ZONE_COLORS[z.zone] }));
+  horizontalBar(document.getElementById('chartTauxSortie'), data,
+    { suffix: '%', tooltipLabel: 'Taux de sortie', dimUnless: currentZone, ariaLabel: 'Taux de sortie par zone' });
+  const tbl = document.getElementById('tblTauxSortie');
+  tbl.innerHTML = tableHTML(['Zone', 'Bénéficiaires', 'Sorties', 'Taux'], sorted.map(z => [z.zone_short, z.nb_beneficiaires, z.clotures, z.taux_sortie_pct + '%']));
+}
+
+function renderScoreVuln() {
+  const sorted = [...DATA.per_zone].sort((a,b) => b.score_vuln_moyen - a.score_vuln_moyen);
+  const data = sorted.map(z => ({ key: z.zone, label: z.zone_short, value: z.score_vuln_moyen, color: ZONE_COLORS[z.zone] }));
+  horizontalBar(document.getElementById('chartScoreVuln'), data,
+    { tooltipLabel: 'Score moyen', dimUnless: currentZone, ariaLabel: 'Score de vulnérabilité moyen par zone' });
+  const tbl = document.getElementById('tblScoreVuln');
+  tbl.innerHTML = tableHTML(['Zone', 'Score moyen', 'Durée moyenne (mois)'], sorted.map(z => [z.zone_short, z.score_vuln_moyen, z.duree_moyenne_mois]));
+}
+
+function renderCohorte() {
+  document.getElementById('avgVolLabel').textContent = DATA.moyenne_sortie_volontaire;
+  const data = DATA.cohortes.map(c => ({ label: c.cohorte_enregistrement, value: c.taux_sortie_volontaire_pct }));
+  lineChart(document.getElementById('chartCohorte'), data,
+    { suffix: '%', tooltipLabel: 'Taux volontaire', avgLine: DATA.moyenne_sortie_volontaire, ariaLabel: 'Évolution du taux de sortie volontaire' });
+  const tbl = document.getElementById('tblCohorte');
+  tbl.innerHTML = tableHTML(['Cohorte', 'Total', 'Sorties volontaires', 'Taux'], DATA.cohortes.map(c => [c.cohorte_enregistrement, c.total_beneficiaires, c.sorties_volontaires, c.taux_sortie_volontaire_pct + '%']));
+}
+
+function renderSorties() {
+  const data = DATA.proportion_sorties.map(s => ({
+    label: s.type_sortie, value: s.nb_sorties,
+    color: s.type_sortie === 'Volontaire' ? getVar('--status-good') : getVar('--status-critical'),
+  }));
+  donutChart(document.getElementById('chartSorties'), data, { ariaLabel: 'Sorties volontaires vs involontaires' });
+  const tbl = document.getElementById('tblSorties');
+  tbl.innerHTML = tableHTML(['Type', 'Raison', 'Nombre'], DATA.raisons_sortie.map(r => [r.type_sortie, r.raison_sortie, r.nb]));
+}
+
+function renderRisque() {
+  const zone = currentZone ? DATA.per_zone.find(z => z.zone === currentZone) : null;
+  const sub = document.getElementById('riskSub');
+  let data;
+  if (!zone) {
+    sub.textContent = 'Faible / Moyen / Élevé — toutes zones confondues';
+    data = [
+      { label: 'Faible', value: DATA.segmentation_risque[2].nb_beneficiaires, color: getVar('--status-good') },
+      { label: 'Moyen', value: DATA.segmentation_risque[1].nb_beneficiaires, color: getVar('--status-warning') },
+      { label: 'Élevé', value: DATA.segmentation_risque[0].nb_beneficiaires, color: getVar('--status-critical') },
+    ];
+  } else {
+    sub.textContent = 'Faible / Moyen / Élevé — ' + zone.zone_short;
+    data = [
+      { label: 'Faible', value: zone.risque_faible, color: getVar('--status-good') },
+      { label: 'Moyen', value: zone.risque_moyen, color: getVar('--status-warning') },
+      { label: 'Élevé', value: zone.risque_eleve, color: getVar('--status-critical') },
+    ];
+  }
+  verticalBar(document.getElementById('chartRisque'), data, { tooltipLabel: 'Bénéficiaires', ariaLabel: 'Segmentation par niveau de risque' });
+}
+
+function renderDuree() {
+  const sorted = [...DATA.vuln_vs_duree].sort((a,b) => b.duree_moyenne_mois - a.duree_moyenne_mois);
+  const data = sorted.map(v => ({ label: v.categorie_vulnerabilite, value: v.duree_moyenne_mois, color: getVar('--series-blue') }));
+  horizontalBar(document.getElementById('chartDuree'), data,
+    { suffix: ' mois', tooltipLabel: 'Durée moyenne', labelW: 210, ariaLabel: 'Durée moyenne par catégorie de vulnérabilité' });
+}
+
+function renderAlert() {
+  const box = document.getElementById('alertBox');
+  const rows = Object.entries(DATA.alerte_t3_par_zone).sort((a,b) => b[1]-a[1])
+    .map(([z,n]) => `<li>${z} : <b>${n}</b> bénéficiaire(s) actif(s) en attente d'évaluation</li>`).join('');
+  box.innerHTML = `<div class="alert-box">
+    <b>${DATA.alerte_t3_total} bénéficiaires actifs</b> sur ${DATA.actifs} n'ont pas encore été évalués sur le trimestre en cours (2026-T3, encore incomplet à la date de référence).
+    Ce chiffre est attendu à ce stade du trimestre, mais doit être suivi de près jusqu'à couverture complète.
+    <ul>${rows}</ul>
+  </div>`;
+}
+
+function tableHTML(headers, rows) {
+  const th = headers.map(h => `<th>${h}</th>`).join('');
+  const trs = rows.map(r => '<tr>' + r.map(c => `<td>${c}</td>`).join('') + '</tr>').join('');
+  return `<table class="datatable"><thead><tr>${th}</tr></thead><tbody>${trs}</tbody></table>`;
+}
+
+function renderTop10(containerId, rows, deltaKey, deltaLabel, badgeClass) {
+  const container = document.getElementById(containerId);
+  const headers = ['ID', 'Zone', 'Catégorie de vulnérabilité', 'Score début', 'Score fin', deltaLabel];
+  const trs = rows.map(r => `<tr>
+      <td>${r.id_beneficiaire}</td>
+      <td>${r.zone_intervention.replace('Zone ', '').split(' - ')[0]}</td>
+      <td>${r.categorie_vulnerabilite}</td>
+      <td class="num">${r.score_debut}</td>
+      <td class="num">${r.score_fin}</td>
+      <td class="num"><span class="badge ${badgeClass}">${r[deltaKey] > 0 ? (deltaKey==='hausse_score'?'+':'-') : ''}${r[deltaKey]}</span></td>
+    </tr>`).join('');
+  container.innerHTML = `<table class="datatable"><thead><tr>${headers.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${trs}</tbody></table>`;
+}
+
+function renderAll() {
+  buildChips();
+  renderKPI();
+  renderLegendZones();
+  renderTauxSortie();
+  renderScoreVuln();
+  renderCohorte();
+  renderSorties();
+  renderRisque();
+  renderDuree();
+  renderAlert();
+  renderTop10('tblProgression', DATA.top10_progression, 'baisse_score', 'Baisse', 'good');
+  renderTop10('tblAggravation', DATA.top10_aggravation, 'hausse_score', 'Hausse', 'crit');
+}
+
+renderAll();
+window.addEventListener('resize', renderAll);
+</script>
+</body>
+</html>

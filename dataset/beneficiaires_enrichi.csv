@@ -1,0 +1,301 @@
+﻿id_beneficiaire,sexe,age,statut_deplacement,zone_intervention,categorie_vulnerabilite,handicap,type_prise_en_charge,montant_assistance_mensuel_usd,date_enregistrement,cohorte_enregistrement,date_sortie,statut,nb_suivis_dernier_trimestre,duree_prise_en_charge_mois,score_vulnerabilite_moyen,score_vulnerabilite_dernier,dernier_trimestre_suivi,categorie_risque,nb_suivis_total,suivi_dernier_trimestre_recu,cas_chronique_18m
+BEN-0001,M,5,Déplacé interne (PDI),Zone A - Site de déplacés (PDI),Risque d'exploitation et abus (PEAS),Non,Réunification familiale,0,2025-01-21,2025-T1,2025-10-24,Clôturé,,9.1,70.5,72,2025-T4,Eleve,4,False,False
+BEN-0002,F,17,Déplacé interne (PDI),Zone C - Camp de réfugiés,Survivant(e) de violence basée sur le genre (VBG),Non,Réunification familiale,0,2025-12-07,2025-T4,,Actif,,7.3,71.7,72,2026-T2,Eleve,3,True,False
+BEN-0003,F,77,Retourné,Zone E - Zone frontalière,Personne en situation de handicap,Oui,Appui psychosocial (PSS),0,2025-11-30,2025-T4,,Actif,,7.6,38.3,35,2026-T2,Faible,3,True,False
+BEN-0004,M,29,Déplacé interne (PDI),Zone B - Zone urbaine,Personne en situation de handicap,Oui,Gestion de cas individuelle,0,2024-01-06,2024-T1,,Actif,,30.4,45.0,35,2026-T3,Faible,11,True,True
+BEN-0005,M,6,Communauté hôte,Zone C - Camp de réfugiés,Risque d'exploitation et abus (PEAS),Non,Assistance monétaire (cash-based intervention),104,2023-08-24,2023-T3,,Actif,,34.8,22.2,11,2026-T2,Faible,12,True,True
+BEN-0006,M,37,Déplacé interne (PDI),Zone D - Zone rurale,Détresse psychosociale sévère,Non,Assistance juridique,0,2022-06-13,2022-T2,,Actif,,49.1,44.0,35,2026-T2,Faible,17,True,True
+BEN-0007,F,38,Déplacé interne (PDI),Zone C - Camp de réfugiés,Détresse psychosociale sévère,Non,Appui psychosocial (PSS),0,2025-10-04,2025-T4,2026-05-26,Clôturé,,7.7,84.0,78,2026-T2,Eleve,3,True,False
+BEN-0008,M,24,Déplacé interne (PDI),Zone C - Camp de réfugiés,Risque d'exploitation et abus (PEAS),Non,Assistance juridique,0,2025-08-03,2025-T3,,Actif,,11.5,86.8,86,2026-T2,Eleve,4,True,False
+BEN-0009,M,10,Déplacé interne (PDI),Zone D - Zone rurale,Enfant séparé ou non accompagné,Oui,Assistance juridique,0,2024-04-01,2024-T2,2025-01-02,Clôturé,,9.1,59.2,55,2025-T1,Moyen,4,False,False
+BEN-0010,M,54,Retourné,Zone B - Zone urbaine,Absence de documentation civile,Non,Réunification familiale,0,2024-07-28,2024-T3,2025-02-15,Clôturé,,6.6,60.0,53,2025-T1,Moyen,3,False,False
+BEN-0011,M,73,Réfugié,Zone D - Zone rurale,Personne en situation de handicap,Oui,Assistance monétaire (cash-based intervention),90,2024-03-28,2024-T1,2024-10-15,Clôturé,,6.6,46.7,38,2024-T3,Faible,3,False,False
+BEN-0012,F,21,Déplacé interne (PDI),Zone A - Site de déplacés (PDI),Ménage dirigé par une femme,Non,Assistance monétaire (cash-based intervention),84,2022-05-11,2022-T2,2025-11-11,Clôturé,,42.1,14.4,10,2025-T4,Faible,15,False,True
+BEN-0013,F,53,Retourné,Zone A - Site de déplacés (PDI),Ménage dirigé par une femme,Non,Assistance monétaire (cash-based intervention),107,2026-03-18,2026-T1,,Actif,,4.0,91.0,89,2026-T2,Eleve,2,True,False
+BEN-0014,F,69,Communauté hôte,Zone C - Camp de réfugiés,Personne âgée à besoins spécifiques,Non,Assistance juridique,0,2024-10-22,2024-T4,,Actif,,20.8,49.9,28,2026-T2,Faible,7,True,True
+BEN-0015,F,24,Réfugié,Zone B - Zone urbaine,Ménage dirigé par une femme,Non,Appui psychosocial (PSS),0,2024-02-05,2024-T1,,Actif,,29.4,41.5,23,2026-T2,Faible,10,True,True
+BEN-0016,F,51,Réfugié,Zone C - Camp de réfugiés,Ménage dirigé par une femme,Non,Assistance juridique,0,2023-09-22,2023-T3,2024-07-24,Clôturé,,10.1,55.8,36,2024-T2,Faible,4,False,False
+BEN-0017,F,19,Déplacé interne (PDI),Zone C - Camp de réfugiés,Détresse psychosociale sévère,Non,Référencement multisectoriel,0,2022-09-15,2022-T3,2025-07-14,Clôturé,,33.9,44.2,5,2025-T2,Faible,12,False,True
+BEN-0018,F,28,Réfugié,Zone E - Zone frontalière,Absence de documentation civile,Non,Assistance monétaire (cash-based intervention),50,2026-03-27,2026-T1,,Actif,,3.7,48.0,50,2026-T2,Moyen,2,True,False
+BEN-0019,M,12,Réfugié,Zone C - Camp de réfugiés,Séparation familiale,Non,Gestion de cas individuelle,0,2023-05-23,2023-T2,2025-06-13,Clôturé,,24.7,39.2,30,2025-T2,Faible,9,False,True
+BEN-0020,F,47,Déplacé interne (PDI),Zone A - Site de déplacés (PDI),Survivant(e) de violence basée sur le genre (VBG),Non,Appui psychosocial (PSS),0,2022-05-19,2022-T2,,Actif,,50.0,19.9,15,2026-T2,Faible,17,True,True
+BEN-0021,F,18,Réfugié,Zone B - Zone urbaine,Détresse psychosociale sévère,Non,Réunification familiale,0,2025-03-15,2025-T1,,Actif,,16.1,50.3,43,2026-T2,Moyen,6,True,False
+BEN-0022,M,62,Déplacé interne (PDI),Zone A - Site de déplacés (PDI),Personne en situation de handicap,Oui,Référencement santé mentale,0,2023-12-27,2023-T4,2025-06-17,Clôturé,,17.7,53.8,39,2025-T1,Faible,6,False,False
+BEN-0023,M,17,Déplacé interne (PDI),Zone E - Zone frontalière,Détresse psychosociale sévère,Non,Assistance juridique,0,2022-08-12,2022-T3,2023-11-04,Clôturé,,14.8,53.8,35,2023-T3,Faible,5,False,False
+BEN-0024,F,26,Déplacé interne (PDI),Zone B - Zone urbaine,Ménage dirigé par une femme,Non,Référencement santé mentale,0,2025-02-01,2025-T1,2026-03-01,Clôturé,,12.9,60.4,52,2026-T1,Moyen,5,False,False
+BEN-0025,M,18,Communauté hôte,Zone E - Zone frontalière,Absence de documentation civile,Non,Référencement santé mentale,0,2024-09-12,2024-T3,2025-12-26,Clôturé,,15.4,52.8,45,2025-T4,Moyen,6,False,False
+BEN-0026,F,28,Déplacé interne (PDI),Zone E - Zone frontalière,Absence de documentation civile,Non,Référencement santé mentale,0,2023-08-08,2023-T3,2026-06-13,Clôturé,,34.2,69.6,45,2026-T2,Moyen,12,True,True
+BEN-0027,M,17,Déplacé interne (PDI),Zone C - Camp de réfugiés,Séparation familiale,Non,Gestion de cas individuelle,0,2025-04-01,2025-T2,,Actif,,15.5,56.5,38,2026-T3,Faible,6,True,False
+BEN-0028,F,32,Réfugié,Zone C - Camp de réfugiés,Survivant(e) de violence basée sur le genre (VBG),Non,Appui psychosocial (PSS),0,2022-04-27,2022-T2,,Actif,,50.7,26.4,5,2026-T2,Faible,17,True,True
+BEN-0029,F,23,Communauté hôte,Zone A - Site de déplacés (PDI),Survivant(e) de violence basée sur le genre (VBG),Non,Assistance monétaire (cash-based intervention),104,2023-05-20,2023-T2,2023-10-08,Clôturé,,4.6,90.5,87,2023-T3,Eleve,2,False,False
+BEN-0030,F,49,Déplacé interne (PDI),Zone B - Zone urbaine,Survivant(e) de violence basée sur le genre (VBG),Non,Assistance juridique,0,2023-05-04,2023-T2,2024-03-27,Clôturé,,10.8,86.8,78,2024-T1,Eleve,4,False,False
+BEN-0031,F,9,Communauté hôte,Zone E - Zone frontalière,Séparation familiale,Oui,Assistance monétaire (cash-based intervention),34,2025-02-27,2025-T1,,Actif,,16.6,67.7,63,2026-T2,Moyen,6,True,False
+BEN-0032,F,50,Communauté hôte,Zone E - Zone frontalière,Ménage dirigé par une femme,Non,Assistance juridique,0,2023-08-07,2023-T3,2026-02-05,Clôturé,,30.0,45.6,6,2025-T4,Faible,10,False,True
+BEN-0033,F,37,Retourné,Zone E - Zone frontalière,Ménage dirigé par une femme,Oui,Référencement multisectoriel,0,2025-02-09,2025-T1,2026-03-15,Clôturé,,13.1,73.2,48,2026-T1,Moyen,5,False,False
+BEN-0034,F,4,Retourné,Zone E - Zone frontalière,Enfant séparé ou non accompagné,Non,Assistance juridique,0,2025-05-23,2025-T2,2026-01-13,Clôturé,,7.7,55.7,51,2025-T4,Moyen,3,False,False
+BEN-0035,M,8,Communauté hôte,Zone B - Zone urbaine,Enfant séparé ou non accompagné,Oui,Réunification familiale,0,2024-05-17,2024-T2,,Actif,,26.0,33.0,18,2026-T2,Faible,9,True,True
+BEN-0036,F,33,Déplacé interne (PDI),Zone C - Camp de réfugiés,Survivant(e) de violence basée sur le genre (VBG),Non,Assistance monétaire (cash-based intervention),26,2025-12-16,2025-T4,,Actif,,7.0,57.0,45,2026-T2,Moyen,3,True,False
+BEN-0037,M,4,Réfugié,Zone E - Zone frontalière,Enfant séparé ou non accompagné,Non,Appui psychosocial (PSS),0,2022-03-27,2022-T1,2022-08-15,Clôturé,,4.6,67.0,61,2022-T2,Moyen,2,False,False
+BEN-0038,M,27,Déplacé interne (PDI),Zone C - Camp de réfugiés,Détresse psychosociale sévère,Non,Référencement multisectoriel,0,2024-04-12,2024-T2,,Actif,,27.2,28.7,13,2026-T3,Faible,10,True,True
+BEN-0039,M,7,Communauté hôte,Zone E - Zone frontalière,Séparation familiale,Non,Gestion de cas individuelle,0,2023-01-03,2023-T1,2025-01-12,Clôturé,,24.3,32.6,5,2025-T1,Faible,9,False,True
+BEN-0040,M,40,Communauté hôte,Zone E - Zone frontalière,Détresse psychosociale sévère,Non,Référencement multisectoriel,0,2025-12-07,2025-T4,2026-02-14,Clôturé,,2.3,55.0,55,2025-T4,Moyen,1,False,False
+BEN-0041,F,28,Déplacé interne (PDI),Zone E - Zone frontalière,Détresse psychosociale sévère,Non,Référencement multisectoriel,0,2023-04-12,2023-T2,2024-07-10,Clôturé,,14.9,68.4,49,2024-T2,Moyen,5,False,False
+BEN-0042,F,35,Déplacé interne (PDI),Zone E - Zone frontalière,Ménage dirigé par une femme,Non,Référencement santé mentale,0,2025-10-23,2025-T4,,Actif,,8.8,72.7,70,2026-T2,Moyen,3,True,False
+BEN-0043,F,19,Déplacé interne (PDI),Zone E - Zone frontalière,Ménage dirigé par une femme,Non,Assistance juridique,0,2022-03-20,2022-T1,2024-10-24,Clôturé,,31.2,66.5,55,2024-T3,Moyen,11,False,True
+BEN-0044,F,85,Réfugié,Zone C - Camp de réfugiés,Personne âgée à besoins spécifiques,Non,Assistance monétaire (cash-based intervention),25,2023-01-25,2023-T1,2025-09-04,Clôturé,,31.3,49.1,27,2025-T3,Faible,11,False,True
+BEN-0045,F,52,Retourné,Zone E - Zone frontalière,Ménage dirigé par une femme,Non,Référencement santé mentale,0,2022-05-24,2022-T2,,Actif,,49.8,28.6,5,2026-T2,Faible,17,True,True
+BEN-0046,F,57,Retourné,Zone E - Zone frontalière,Absence de documentation civile,Non,Assistance juridique,0,2025-09-27,2025-T3,,Actif,,9.7,63.8,48,2026-T2,Moyen,4,True,False
+BEN-0047,F,36,Retourné,Zone A - Site de déplacés (PDI),Ménage dirigé par une femme,Non,Réunification familiale,0,2022-12-23,2022-T4,2024-10-29,Clôturé,,22.2,71.2,47,2024-T3,Moyen,8,False,True
+BEN-0048,F,18,Retourné,Zone A - Site de déplacés (PDI),Ménage dirigé par une femme,Non,Assistance juridique,0,2024-08-10,2024-T3,2025-05-15,Clôturé,,9.1,49.5,39,2025-T2,Faible,4,False,False
+BEN-0049,F,28,Retourné,Zone B - Zone urbaine,Ménage dirigé par une femme,Non,Gestion de cas individuelle,0,2026-03-19,2026-T1,,Actif,,4.0,75.5,73,2026-T2,Eleve,2,True,False
+BEN-0050,F,85,Déplacé interne (PDI),Zone A - Site de déplacés (PDI),Personne âgée à besoins spécifiques,Non,Référencement multisectoriel,0,2022-05-30,2022-T2,2026-02-07,Clôturé,,44.3,46.9,33,2025-T4,Faible,15,False,True
+BEN-0051,F,17,Retourné,Zone A - Site de déplacés (PDI),Risque d'exploitation et abus (PEAS),Oui,Référencement multisectoriel,0,2022-08-07,2022-T3,2023-12-28,Clôturé,,16.7,64.0,57,2023-T4,Moyen,6,False,False
+BEN-0052,F,16,Communauté hôte,Zone C - Camp de réfugiés,Enfant séparé ou non accompagné,Non,Appui psychosocial (PSS),0,2024-08-09,2024-T3,,Actif,,23.3,55.1,30,2026-T2,Faible,8,True,True
+BEN-0053,F,56,Réfugié,Zone D - Zone rurale,Absence de documentation civile,Non,Assistance monétaire (cash-based intervention),95,2024-05-23,2024-T2,,Actif,,25.8,40.1,12,2026-T2,Faible,9,True,True
+BEN-0054,F,28,Déplacé interne (PDI),Zone C - Camp de réfugiés,Ménage dirigé par une femme,Non,Réunification familiale,0,2023-07-22,2023-T3,2026-06-08,Clôturé,,34.6,43.4,50,2026-T2,Moyen,12,True,True
+BEN-0055,F,13,Déplacé interne (PDI),Zone D - Zone rurale,Risque d'exploitation et abus (PEAS),Non,Assistance monétaire (cash-based intervention),74,2022-06-15,2022-T2,2023-11-30,Clôturé,,17.5,78.2,75,2023-T3,Eleve,6,False,False
+BEN-0056,F,6,Réfugié,Zone B - Zone urbaine,Séparation familiale,Non,Appui psychosocial (PSS),0,2024-05-10,2024-T2,2026-02-27,Clôturé,,21.6,47.0,18,2026-T1,Faible,8,False,True
+BEN-0057,M,19,Déplacé interne (PDI),Zone D - Zone rurale,Absence de documentation civile,Oui,Assistance juridique,0,2023-09-04,2023-T3,2026-03-25,Clôturé,,30.7,38.5,5,2026-T1,Faible,11,False,True
+BEN-0058,F,67,Réfugié,Zone D - Zone rurale,Détresse psychosociale sévère,Non,Appui psychosocial (PSS),0,2024-09-26,2024-T3,2026-02-14,Clôturé,,16.6,25.0,5,2025-T4,Faible,6,False,False
+BEN-0059,F,42,Réfugié,Zone C - Camp de réfugiés,Ménage dirigé par une femme,Non,Référencement santé mentale,0,2022-09-19,2022-T3,,Actif,,45.9,15.1,5,2026-T2,Faible,16,True,True
+BEN-0060,F,43,Déplacé interne (PDI),Zone C - Camp de réfugiés,Ménage dirigé par une femme,Non,Référencement multisectoriel,0,2024-08-03,2024-T3,2025-06-25,Clôturé,,10.7,47.0,53,2025-T2,Moyen,4,False,False
+BEN-0061,F,66,Communauté hôte,Zone B - Zone urbaine,Personne âgée à besoins spécifiques,Non,Référencement multisectoriel,0,2024-05-13,2024-T2,2024-10-03,Clôturé,,4.7,63.0,61,2024-T3,Moyen,2,False,False
+BEN-0062,F,52,Déplacé interne (PDI),Zone E - Zone frontalière,Ménage dirigé par une femme,Oui,Réunification familiale,0,2022-03-24,2022-T1,2023-10-11,Clôturé,,18.6,53.9,46,2023-T3,Moyen,7,False,True
+BEN-0063,M,0,Réfugié,Zone A - Site de déplacés (PDI),Enfant séparé ou non accompagné,Non,Appui psychosocial (PSS),0,2024-08-10,2024-T3,,Actif,,23.2,25.6,5,2026-T2,Faible,8,True,True
+BEN-0064,M,24,Retourné,Zone E - Zone frontalière,Détresse psychosociale sévère,Non,Appui psychosocial (PSS),0,2023-09-30,2023-T3,2023-12-25,Clôturé,,2.8,89.0,89,2023-T3,Eleve,1,False,False
+BEN-0065,M,54,Déplacé interne (PDI),Zone E - Zone frontalière,Absence de documentation civile,Non,Gestion de cas individuelle,0,2025-04-27,2025-T2,,Actif,,14.7,62.0,51,2026-T2,Moyen,5,True,False
+BEN-0066,M,8,Retourné,Zone B - Zone urbaine,Risque d'exploitation et abus (PEAS),Non,Référencement multisectoriel,0,2025-03-05,2025-T1,,Actif,,16.4,77.7,78,2026-T2,Eleve,6,True,False
+BEN-0067,M,73,Réfugié,Zone A - Site de déplacés (PDI),Personne âgée à besoins spécifiques,Oui,Référencement santé mentale,0,2024-09-30,2024-T3,2025-12-04,Clôturé,,14.1,61.6,34,2025-T3,Faible,5,False,False
+BEN-0068,M,19,Retourné,Zone C - Camp de réfugiés,Risque d'exploitation et abus (PEAS),Non,Assistance juridique,0,2025-06-15,2025-T2,,Actif,,13.1,73.2,59,2026-T2,Moyen,5,True,False
+BEN-0069,F,48,Réfugié,Zone E - Zone frontalière,Ménage dirigé par une femme,Non,Appui psychosocial (PSS),0,2022-06-27,2022-T2,2025-03-06,Clôturé,,32.3,72.2,61,2024-T4,Moyen,11,False,True
+BEN-0070,M,61,Déplacé interne (PDI),Zone C - Camp de réfugiés,Personne en situation de handicap,Oui,Référencement santé mentale,0,2023-10-28,2023-T4,2024-07-31,Clôturé,,9.1,59.0,51,2024-T3,Moyen,4,False,False
+BEN-0071,F,68,Retourné,Zone E - Zone frontalière,Personne âgée à besoins spécifiques,Non,Gestion de cas individuelle,0,2024-11-24,2024-T4,,Actif,,19.7,83.4,68,2026-T2,Moyen,7,True,True
+BEN-0072,F,38,Retourné,Zone D - Zone rurale,Survivant(e) de violence basée sur le genre (VBG),Non,Référencement santé mentale,0,2024-07-06,2024-T3,,Actif,,24.4,51.4,53,2026-T3,Moyen,9,True,True
+BEN-0073,F,26,Retourné,Zone A - Site de déplacés (PDI),Survivant(e) de violence basée sur le genre (VBG),Non,Assistance monétaire (cash-based intervention),70,2024-12-23,2024-T4,2026-01-25,Clôturé,,13.1,68.2,61,2025-T4,Moyen,5,False,False
+BEN-0074,F,8,Retourné,Zone A - Site de déplacés (PDI),Séparation familiale,Non,Réunification familiale,0,2025-01-02,2025-T1,,Actif,,18.5,65.6,56,2026-T3,Moyen,7,True,True
+BEN-0075,F,6,Retourné,Zone C - Camp de réfugiés,Séparation familiale,Non,Assistance monétaire (cash-based intervention),49,2025-05-07,2025-T2,2025-08-26,Clôturé,,3.6,86.0,90,2025-T3,Eleve,2,False,False
+BEN-0076,F,48,Réfugié,Zone A - Site de déplacés (PDI),Personne en situation de handicap,Oui,Assistance juridique,0,2022-04-04,2022-T2,,Actif,,51.4,53.3,34,2026-T3,Faible,18,True,True
+BEN-0077,M,9,Déplacé interne (PDI),Zone D - Zone rurale,Risque d'exploitation et abus (PEAS),Oui,Assistance juridique,0,2024-08-19,2024-T3,2025-10-01,Clôturé,,13.4,50.4,38,2025-T3,Faible,5,False,False
+BEN-0078,F,1,Déplacé interne (PDI),Zone E - Zone frontalière,Enfant séparé ou non accompagné,Oui,Référencement santé mentale,0,2022-06-01,2022-T2,2026-06-05,Clôturé,,48.1,51.8,18,2026-T2,Faible,17,True,True
+BEN-0079,F,21,Déplacé interne (PDI),Zone E - Zone frontalière,Survivant(e) de violence basée sur le genre (VBG),Non,Assistance monétaire (cash-based intervention),53,2024-05-02,2024-T2,2026-03-26,Clôturé,,22.8,40.8,38,2026-T1,Faible,8,False,True
+BEN-0080,F,38,Communauté hôte,Zone C - Camp de réfugiés,Détresse psychosociale sévère,Non,Assistance juridique,0,2025-03-10,2025-T1,,Actif,,16.3,50.5,33,2026-T2,Faible,6,True,False
+BEN-0081,M,8,Déplacé interne (PDI),Zone A - Site de déplacés (PDI),Risque d'exploitation et abus (PEAS),Non,Appui psychosocial (PSS),0,2023-05-07,2023-T2,2023-12-06,Clôturé,,7.0,61.0,64,2023-T4,Moyen,3,False,False
+BEN-0082,F,13,Déplacé interne (PDI),Zone C - Camp de réfugiés,Enfant séparé ou non accompagné,Non,Réunification familiale,0,2023-08-03,2023-T3,2025-01-08,Clôturé,,17.2,58.7,55,2024-T4,Moyen,6,False,False
+BEN-0083,F,26,Réfugié,Zone D - Zone rurale,Survivant(e) de violence basée sur le genre (VBG),Non,Appui psychosocial (PSS),0,2024-05-20,2024-T2,2025-03-06,Clôturé,,9.5,62.2,65,2025-T1,Moyen,4,False,False
+BEN-0084,M,13,Déplacé interne (PDI),Zone A - Site de déplacés (PDI),Risque d'exploitation et abus (PEAS),Non,Réunification familiale,0,2025-03-11,2025-T1,,Actif,,16.2,45.8,36,2026-T2,Faible,6,True,False
+BEN-0085,F,47,Communauté hôte,Zone C - Camp de réfugiés,Ménage dirigé par une femme,Non,Référencement santé mentale,0,2024-06-15,2024-T2,2024-09-23,Clôturé,,3.3,51.0,53,2024-T3,Moyen,2,False,False
+BEN-0086,F,61,Déplacé interne (PDI),Zone B - Zone urbaine,Détresse psychosociale sévère,Non,Référencement multisectoriel,0,2025-03-24,2025-T1,,Actif,,15.8,36.5,5,2026-T2,Faible,6,True,False
+BEN-0087,F,29,Déplacé interne (PDI),Zone D - Zone rurale,Survivant(e) de violence basée sur le genre (VBG),Non,Référencement santé mentale,0,2023-07-24,2023-T3,2026-03-02,Clôturé,,31.3,55.5,41,2026-T1,Moyen,11,False,True
+BEN-0088,M,20,Réfugié,Zone C - Camp de réfugiés,Risque d'exploitation et abus (PEAS),Non,Gestion de cas individuelle,0,2022-11-26,2022-T4,2025-11-04,Clôturé,,35.3,23.4,5,2025-T3,Faible,12,False,True
+BEN-0089,M,53,Réfugié,Zone C - Camp de réfugiés,Personne en situation de handicap,Oui,Assistance juridique,0,2023-06-01,2023-T2,2025-11-04,Clôturé,,29.1,30.2,5,2025-T3,Faible,10,False,True
+BEN-0090,M,66,Réfugié,Zone C - Camp de réfugiés,Détresse psychosociale sévère,Non,Appui psychosocial (PSS),0,2024-11-27,2024-T4,2026-06-20,Clôturé,,18.7,38.6,29,2026-T2,Faible,7,True,True
+BEN-0091,F,6,Communauté hôte,Zone C - Camp de réfugiés,Risque d'exploitation et abus (PEAS),Non,Réunification familiale,0,2024-09-19,2024-T3,2025-07-21,Clôturé,,10.0,34.5,29,2025-T2,Faible,4,False,False
+BEN-0092,M,9,Déplacé interne (PDI),Zone C - Camp de réfugiés,Séparation familiale,Non,Gestion de cas individuelle,0,2024-08-03,2024-T3,,Actif,,23.5,50.5,21,2026-T2,Faible,8,True,True
+BEN-0093,F,9,Réfugié,Zone D - Zone rurale,Risque d'exploitation et abus (PEAS),Non,Référencement multisectoriel,0,2024-09-15,2024-T3,,Actif,,22.0,81.6,73,2026-T2,Eleve,8,True,True
+BEN-0094,F,72,Réfugié,Zone A - Site de déplacés (PDI),Personne en situation de handicap,Oui,Réunification familiale,0,2022-10-07,2022-T4,,Actif,,45.3,33.4,5,2026-T3,Faible,16,True,True
+BEN-0095,F,55,Déplacé interne (PDI),Zone D - Zone rurale,Personne en situation de handicap,Oui,Gestion de cas individuelle,0,2023-08-03,2023-T3,2026-02-05,Clôturé,,30.1,69.0,55,2026-T1,Moyen,11,False,True
+BEN-0096,M,20,Réfugié,Zone C - Camp de réfugiés,Risque d'exploitation et abus (PEAS),Non,Référencement multisectoriel,0,2025-01-17,2025-T1,2026-07-08,Clôturé,,17.6,35.3,17,2026-T2,Faible,6,True,False
+BEN-0097,M,66,Déplacé interne (PDI),Zone A - Site de déplacés (PDI),Personne âgée à besoins spécifiques,Non,Référencement santé mentale,0,2022-03-31,2022-T1,2025-01-22,Clôturé,,33.8,48.1,27,2024-T4,Faible,12,False,True
+BEN-0098,F,12,Communauté hôte,Zone C - Camp de réfugiés,Séparation familiale,Non,Référencement santé mentale,0,2022-03-17,2022-T1,2025-09-05,Clôturé,,41.7,55.4,8,2025-T2,Faible,14,False,True
+BEN-0099,M,63,Réfugié,Zone C - Camp de réfugiés,Personne âgée à besoins spécifiques,Non,Réunification familiale,0,2022-10-23,2022-T4,2023-11-03,Clôturé,,12.4,84.8,84,2023-T4,Eleve,5,False,False
+BEN-0100,F,28,Réfugié,Zone C - Camp de réfugiés,Survivant(e) de violence basée sur le genre (VBG),Non,Référencement multisectoriel,0,2025-10-13,2025-T4,,Actif,,9.1,55.8,56,2026-T3,Moyen,4,True,False
+BEN-0101,M,70,Réfugié,Zone E - Zone frontalière,Personne âgée à besoins spécifiques,Non,Assistance monétaire (cash-based intervention),61,2022-05-21,2022-T2,2026-05-21,Clôturé,,48.0,29.7,12,2026-T2,Faible,17,True,True
+BEN-0102,F,65,Retourné,Zone E - Zone frontalière,Absence de documentation civile,Non,Gestion de cas individuelle,0,2024-06-27,2024-T2,2025-06-28,Clôturé,,12.0,55.4,46,2025-T2,Moyen,5,False,False
+BEN-0103,F,20,Déplacé interne (PDI),Zone A - Site de déplacés (PDI),Absence de documentation civile,Non,Appui psychosocial (PSS),0,2024-12-23,2024-T4,2025-08-24,Clôturé,,8.0,59.3,60,2025-T2,Moyen,3,False,False
+BEN-0104,M,2,Retourné,Zone B - Zone urbaine,Enfant séparé ou non accompagné,Non,Assistance monétaire (cash-based intervention),83,2022-10-21,2022-T4,2024-05-23,Clôturé,,19.1,75.6,47,2024-T2,Moyen,7,False,True
+BEN-0105,M,3,Déplacé interne (PDI),Zone C - Camp de réfugiés,Personne en situation de handicap,Oui,Assistance monétaire (cash-based intervention),100,2022-11-20,2022-T4,2024-12-26,Clôturé,,25.2,67.0,58,2024-T4,Moyen,9,False,True
+BEN-0106,M,56,Déplacé interne (PDI),Zone C - Camp de réfugiés,Personne en situation de handicap,Oui,Référencement santé mentale,0,2024-09-16,2024-T3,2025-12-10,Clôturé,,14.8,54.4,53,2025-T3,Moyen,5,False,False
+BEN-0107,F,23,Déplacé interne (PDI),Zone C - Camp de réfugiés,Risque d'exploitation et abus (PEAS),Non,Référencement santé mentale,0,2023-07-17,2023-T3,2023-12-24,Clôturé,,5.3,82.5,85,2023-T4,Eleve,2,False,False
+BEN-0108,F,65,Déplacé interne (PDI),Zone E - Zone frontalière,Absence de documentation civile,Non,Assistance monétaire (cash-based intervention),104,2023-12-23,2023-T4,2024-09-02,Clôturé,,8.3,73.0,64,2024-T2,Moyen,3,False,False
+BEN-0109,M,19,Réfugié,Zone E - Zone frontalière,Personne en situation de handicap,Oui,Assistance juridique,0,2024-06-21,2024-T2,2025-08-28,Clôturé,,14.2,43.4,30,2025-T2,Faible,5,False,False
+BEN-0110,M,2,Réfugié,Zone B - Zone urbaine,Séparation familiale,Non,Référencement multisectoriel,0,2025-01-09,2025-T1,,Actif,,18.2,77.4,55,2026-T3,Moyen,7,True,True
+BEN-0111,M,76,Déplacé interne (PDI),Zone E - Zone frontalière,Personne âgée à besoins spécifiques,Non,Référencement santé mentale,0,2023-08-28,2023-T3,2024-10-07,Clôturé,,13.3,59.4,56,2024-T3,Moyen,5,False,False
+BEN-0112,M,43,Communauté hôte,Zone A - Site de déplacés (PDI),Détresse psychosociale sévère,Non,Réunification familiale,0,2025-10-13,2025-T4,,Actif,,9.1,53.0,45,2026-T3,Moyen,4,True,False
+BEN-0113,F,53,Déplacé interne (PDI),Zone D - Zone rurale,Absence de documentation civile,Non,Référencement santé mentale,0,2024-01-25,2024-T1,2026-02-11,Clôturé,,24.6,79.9,63,2026-T1,Moyen,9,False,True
+BEN-0114,M,50,Déplacé interne (PDI),Zone E - Zone frontalière,Personne en situation de handicap,Oui,Appui psychosocial (PSS),0,2024-08-23,2024-T3,2026-05-19,Clôturé,,20.8,47.9,40,2026-T1,Moyen,7,False,True
+BEN-0115,F,79,Communauté hôte,Zone A - Site de déplacés (PDI),Personne âgée à besoins spécifiques,Non,Assistance juridique,0,2025-08-22,2025-T3,,Actif,,10.8,91.5,90,2026-T2,Eleve,4,True,False
+BEN-0116,F,1,Déplacé interne (PDI),Zone C - Camp de réfugiés,Enfant séparé ou non accompagné,Non,Appui psychosocial (PSS),0,2024-03-06,2024-T1,2026-03-22,Clôturé,,24.5,48.1,24,2026-T1,Faible,9,False,True
+BEN-0117,M,62,Retourné,Zone B - Zone urbaine,Absence de documentation civile,Non,Référencement santé mentale,0,2025-09-03,2025-T3,2026-07-10,Clôturé,,10.2,68.2,57,2026-T2,Moyen,4,True,False
+BEN-0118,F,13,Réfugié,Zone B - Zone urbaine,Risque d'exploitation et abus (PEAS),Non,Référencement multisectoriel,0,2024-01-13,2024-T1,2026-02-13,Clôturé,,25.0,74.4,78,2026-T1,Eleve,9,False,True
+BEN-0119,M,88,Déplacé interne (PDI),Zone B - Zone urbaine,Personne âgée à besoins spécifiques,Non,Gestion de cas individuelle,0,2024-07-20,2024-T3,2025-04-23,Clôturé,,9.1,66.5,50,2025-T2,Moyen,4,False,False
+BEN-0120,M,24,Déplacé interne (PDI),Zone A - Site de déplacés (PDI),Risque d'exploitation et abus (PEAS),Non,Référencement multisectoriel,0,2025-03-02,2025-T1,2026-06-29,Clôturé,,15.9,65.0,47,2026-T2,Moyen,6,True,False
+BEN-0121,M,27,Déplacé interne (PDI),Zone D - Zone rurale,Détresse psychosociale sévère,Non,Référencement multisectoriel,0,2025-05-05,2025-T2,2025-09-16,Clôturé,,4.4,90.5,90,2025-T3,Eleve,2,False,False
+BEN-0122,F,52,Retourné,Zone A - Site de déplacés (PDI),Absence de documentation civile,Oui,Gestion de cas individuelle,0,2024-01-04,2024-T1,,Actif,,30.4,44.5,7,2026-T3,Faible,11,True,True
+BEN-0123,F,43,Déplacé interne (PDI),Zone B - Zone urbaine,Personne en situation de handicap,Oui,Référencement santé mentale,0,2024-12-13,2024-T4,2025-04-17,Clôturé,,4.1,68.0,63,2025-T1,Moyen,2,False,False
+BEN-0124,F,41,Réfugié,Zone A - Site de déplacés (PDI),Ménage dirigé par une femme,Non,Gestion de cas individuelle,0,2026-01-29,2026-T1,,Actif,,5.6,81.0,79,2026-T2,Eleve,2,True,False
+BEN-0125,F,47,Déplacé interne (PDI),Zone C - Camp de réfugiés,Détresse psychosociale sévère,Non,Référencement multisectoriel,0,2024-04-02,2024-T2,2024-09-19,Clôturé,,5.6,42.5,37,2024-T3,Faible,2,False,False
+BEN-0126,F,46,Réfugié,Zone A - Site de déplacés (PDI),Ménage dirigé par une femme,Oui,Assistance juridique,0,2025-07-02,2025-T3,,Actif,,12.5,28.2,18,2026-T3,Faible,5,True,False
+BEN-0127,F,38,Déplacé interne (PDI),Zone C - Camp de réfugiés,Ménage dirigé par une femme,Non,Référencement santé mentale,0,2022-07-23,2022-T3,2023-05-13,Clôturé,,9.7,65.8,54,2023-T2,Moyen,4,False,False
+BEN-0128,M,55,Communauté hôte,Zone C - Camp de réfugiés,Détresse psychosociale sévère,Non,Appui psychosocial (PSS),0,2024-04-27,2024-T2,2025-10-03,Clôturé,,17.2,35.2,26,2025-T3,Faible,6,False,False
+BEN-0129,F,24,Déplacé interne (PDI),Zone B - Zone urbaine,Ménage dirigé par une femme,Non,Réunification familiale,0,2024-08-29,2024-T3,2025-01-23,Clôturé,,4.8,74.0,72,2024-T4,Eleve,2,False,False
+BEN-0130,F,18,Déplacé interne (PDI),Zone B - Zone urbaine,Survivant(e) de violence basée sur le genre (VBG),Oui,Assistance monétaire (cash-based intervention),77,2025-02-24,2025-T1,2025-06-26,Clôturé,,4.0,96.0,97,2025-T2,Eleve,2,False,False
+BEN-0131,M,81,Communauté hôte,Zone B - Zone urbaine,Personne âgée à besoins spécifiques,Oui,Assistance juridique,0,2025-05-14,2025-T2,2025-09-04,Clôturé,,3.7,61.5,56,2025-T3,Moyen,2,False,False
+BEN-0132,F,11,Communauté hôte,Zone C - Camp de réfugiés,Risque d'exploitation et abus (PEAS),Non,Assistance monétaire (cash-based intervention),98,2024-01-23,2024-T1,2025-01-02,Clôturé,,11.3,49.0,41,2024-T4,Moyen,4,False,False
+BEN-0133,M,56,Communauté hôte,Zone E - Zone frontalière,Personne en situation de handicap,Oui,Assistance monétaire (cash-based intervention),28,2025-10-14,2025-T4,,Actif,,9.1,73.0,77,2026-T3,Eleve,4,True,False
+BEN-0134,F,13,Retourné,Zone B - Zone urbaine,Risque d'exploitation et abus (PEAS),Non,Assistance juridique,0,2022-01-13,2022-T1,2023-01-01,Clôturé,,11.6,53.2,39,2022-T4,Faible,4,False,False
+BEN-0135,F,17,Communauté hôte,Zone D - Zone rurale,Risque d'exploitation et abus (PEAS),Non,Assistance monétaire (cash-based intervention),68,2023-03-17,2023-T1,2025-11-30,Clôturé,,32.5,66.5,42,2025-T3,Moyen,11,False,True
+BEN-0136,M,9,Réfugié,Zone D - Zone rurale,Enfant séparé ou non accompagné,Non,Gestion de cas individuelle,0,2022-11-15,2022-T4,2026-07-02,Clôturé,,43.5,21.4,5,2026-T2,Faible,15,True,True
+BEN-0137,F,17,Réfugié,Zone C - Camp de réfugiés,Survivant(e) de violence basée sur le genre (VBG),Non,Assistance juridique,0,2023-03-18,2023-T1,2024-01-05,Clôturé,,9.6,94.8,100,2023-T4,Eleve,4,False,False
+BEN-0138,F,63,Réfugié,Zone C - Camp de réfugiés,Personne âgée à besoins spécifiques,Non,Gestion de cas individuelle,0,2023-03-28,2023-T1,2023-09-16,Clôturé,,5.7,90.5,92,2023-T2,Eleve,2,False,False
+BEN-0139,M,31,Retourné,Zone D - Zone rurale,Survivant(e) de violence basée sur le genre (VBG),Non,Gestion de cas individuelle,0,2022-01-16,2022-T1,2024-08-14,Clôturé,,30.9,37.9,8,2024-T3,Faible,11,False,True
+BEN-0140,M,12,Réfugié,Zone A - Site de déplacés (PDI),Enfant séparé ou non accompagné,Non,Assistance juridique,0,2022-05-28,2022-T2,2022-10-21,Clôturé,,4.8,55.5,59,2022-T3,Moyen,2,False,False
+BEN-0141,F,47,Réfugié,Zone E - Zone frontalière,Ménage dirigé par une femme,Non,Réunification familiale,0,2025-08-04,2025-T3,,Actif,,11.4,65.8,61,2026-T2,Moyen,4,True,False
+BEN-0142,M,0,Communauté hôte,Zone A - Site de déplacés (PDI),Enfant séparé ou non accompagné,Non,Réunification familiale,0,2024-01-12,2024-T1,2024-06-28,Clôturé,,5.5,79.0,80,2024-T2,Eleve,2,False,False
+BEN-0143,F,77,Communauté hôte,Zone A - Site de déplacés (PDI),Personne en situation de handicap,Oui,Réunification familiale,0,2023-11-27,2023-T4,2026-04-02,Clôturé,,28.2,68.8,38,2026-T1,Faible,10,False,True
+BEN-0144,M,16,Déplacé interne (PDI),Zone C - Camp de réfugiés,Enfant séparé ou non accompagné,Non,Assistance juridique,0,2026-01-29,2026-T1,,Actif,,5.6,67.5,70,2026-T2,Moyen,2,True,False
+BEN-0145,F,9,Déplacé interne (PDI),Zone A - Site de déplacés (PDI),Risque d'exploitation et abus (PEAS),Non,Référencement multisectoriel,0,2025-09-04,2025-T3,2026-07-13,Clôturé,,10.3,84.2,74,2026-T2,Eleve,4,True,False
+BEN-0146,F,54,Communauté hôte,Zone C - Camp de réfugiés,Ménage dirigé par une femme,Non,Réunification familiale,0,2025-07-03,2025-T3,2026-02-09,Clôturé,,7.3,82.0,73,2026-T1,Eleve,3,False,False
+BEN-0147,F,2,Retourné,Zone C - Camp de réfugiés,Enfant séparé ou non accompagné,Non,Assistance juridique,0,2024-11-05,2024-T4,2026-04-21,Clôturé,,17.5,74.7,69,2026-T1,Moyen,6,False,False
+BEN-0148,F,21,Réfugié,Zone B - Zone urbaine,Ménage dirigé par une femme,Non,Gestion de cas individuelle,0,2025-06-13,2025-T2,,Actif,,13.1,50.6,30,2026-T2,Faible,5,True,False
+BEN-0149,M,78,Communauté hôte,Zone D - Zone rurale,Personne âgée à besoins spécifiques,Non,Référencement multisectoriel,0,2025-03-16,2025-T1,,Actif,,16.1,69.3,63,2026-T2,Moyen,6,True,False
+BEN-0150,F,75,Réfugié,Zone E - Zone frontalière,Personne âgée à besoins spécifiques,Non,Référencement multisectoriel,0,2023-12-05,2023-T4,,Actif,,31.4,60.9,48,2026-T2,Moyen,11,True,True
+BEN-0151,F,23,Communauté hôte,Zone D - Zone rurale,Survivant(e) de violence basée sur le genre (VBG),Non,Assistance monétaire (cash-based intervention),74,2022-11-22,2022-T4,2024-08-22,Clôturé,,21.0,83.0,78,2024-T3,Eleve,8,False,True
+BEN-0152,F,39,Réfugié,Zone A - Site de déplacés (PDI),Ménage dirigé par une femme,Non,Assistance juridique,0,2022-07-13,2022-T3,2024-11-10,Clôturé,,28.0,55.1,29,2024-T4,Faible,10,False,True
+BEN-0153,M,79,Réfugié,Zone B - Zone urbaine,Personne en situation de handicap,Oui,Appui psychosocial (PSS),0,2023-12-18,2023-T4,2025-12-18,Clôturé,,24.0,32.9,5,2025-T4,Faible,9,False,True
+BEN-0154,F,12,Déplacé interne (PDI),Zone D - Zone rurale,Séparation familiale,Non,Réunification familiale,0,2023-11-04,2023-T4,,Actif,,32.4,27.9,5,2026-T2,Faible,11,True,True
+BEN-0155,F,16,Réfugié,Zone C - Camp de réfugiés,Séparation familiale,Oui,Assistance juridique,0,2023-01-05,2023-T1,,Actif,,42.4,32.6,5,2026-T3,Faible,15,True,True
+BEN-0156,F,84,Déplacé interne (PDI),Zone A - Site de déplacés (PDI),Personne âgée à besoins spécifiques,Non,Référencement multisectoriel,0,2022-07-27,2022-T3,2025-10-04,Clôturé,,38.3,50.0,22,2025-T3,Faible,13,False,True
+BEN-0157,F,70,Communauté hôte,Zone C - Camp de réfugiés,Détresse psychosociale sévère,Non,Assistance monétaire (cash-based intervention),113,2024-02-11,2024-T1,2024-10-13,Clôturé,,8.0,59.7,62,2024-T3,Moyen,3,False,False
+BEN-0158,M,65,Déplacé interne (PDI),Zone D - Zone rurale,Détresse psychosociale sévère,Non,Réunification familiale,0,2023-05-02,2023-T2,,Actif,,38.5,47.3,29,2026-T2,Faible,13,True,True
+BEN-0159,F,19,Communauté hôte,Zone A - Site de déplacés (PDI),Risque d'exploitation et abus (PEAS),Non,Référencement multisectoriel,0,2023-02-02,2023-T1,2026-06-14,Clôturé,,40.3,66.1,22,2026-T2,Faible,14,True,True
+BEN-0160,M,47,Réfugié,Zone D - Zone rurale,Absence de documentation civile,Non,Appui psychosocial (PSS),0,2023-02-13,2023-T1,2024-01-22,Clôturé,,11.3,79.8,68,2023-T4,Moyen,4,False,False
+BEN-0161,M,17,Réfugié,Zone E - Zone frontalière,Détresse psychosociale sévère,Non,Référencement multisectoriel,0,2024-11-22,2024-T4,,Actif,,19.8,58.6,40,2026-T2,Moyen,7,True,True
+BEN-0162,F,22,Déplacé interne (PDI),Zone E - Zone frontalière,Personne en situation de handicap,Oui,Référencement santé mentale,0,2022-07-07,2022-T3,,Actif,,48.4,31.9,10,2026-T3,Faible,17,True,True
+BEN-0163,M,59,Réfugié,Zone E - Zone frontalière,Personne en situation de handicap,Oui,Référencement santé mentale,0,2024-10-25,2024-T4,2026-01-23,Clôturé,,14.9,65.6,55,2025-T4,Moyen,5,False,False
+BEN-0164,F,41,Déplacé interne (PDI),Zone B - Zone urbaine,Absence de documentation civile,Non,Assistance juridique,0,2022-10-27,2022-T4,2024-08-04,Clôturé,,21.3,21.2,7,2024-T3,Faible,8,False,True
+BEN-0165,M,48,Retourné,Zone A - Site de déplacés (PDI),Absence de documentation civile,Non,Gestion de cas individuelle,0,2022-06-12,2022-T2,2023-10-26,Clôturé,,16.5,50.8,43,2023-T3,Moyen,6,False,False
+BEN-0166,M,49,Réfugié,Zone C - Camp de réfugiés,Détresse psychosociale sévère,Non,Appui psychosocial (PSS),0,2023-09-09,2023-T3,2024-07-09,Clôturé,,10.0,47.5,40,2024-T2,Moyen,4,False,False
+BEN-0167,F,57,Communauté hôte,Zone A - Site de déplacés (PDI),Ménage dirigé par une femme,Non,Gestion de cas individuelle,0,2025-07-18,2025-T3,,Actif,,12.0,55.0,58,2026-T3,Moyen,5,True,False
+BEN-0168,F,20,Déplacé interne (PDI),Zone A - Site de déplacés (PDI),Personne en situation de handicap,Oui,Assistance monétaire (cash-based intervention),35,2024-05-03,2024-T2,2026-05-17,Clôturé,,24.4,23.2,5,2026-T2,Faible,9,True,True
+BEN-0169,F,41,Réfugié,Zone C - Camp de réfugiés,Ménage dirigé par une femme,Non,Assistance monétaire (cash-based intervention),30,2022-02-11,2022-T1,2024-11-29,Clôturé,,33.6,35.2,21,2024-T4,Faible,12,False,True
+BEN-0170,F,16,Retourné,Zone A - Site de déplacés (PDI),Risque d'exploitation et abus (PEAS),Non,Réunification familiale,0,2025-09-07,2025-T3,,Actif,,10.3,64.5,70,2026-T2,Moyen,4,True,False
+BEN-0171,M,61,Déplacé interne (PDI),Zone A - Site de déplacés (PDI),Détresse psychosociale sévère,Non,Réunification familiale,0,2022-12-25,2022-T4,2025-10-01,Clôturé,,33.2,28.8,11,2025-T3,Faible,12,False,True
+BEN-0172,M,48,Déplacé interne (PDI),Zone D - Zone rurale,Absence de documentation civile,Non,Référencement santé mentale,0,2022-03-17,2022-T1,2022-08-13,Clôturé,,4.9,50.0,44,2022-T2,Moyen,2,False,False
+BEN-0173,F,70,Réfugié,Zone E - Zone frontalière,Détresse psychosociale sévère,Non,Assistance monétaire (cash-based intervention),61,2024-08-27,2024-T3,2025-05-09,Clôturé,,8.4,64.3,47,2025-T1,Moyen,3,False,False
+BEN-0174,F,84,Déplacé interne (PDI),Zone C - Camp de réfugiés,Personne âgée à besoins spécifiques,Non,Référencement santé mentale,0,2024-03-30,2024-T1,,Actif,,27.6,52.8,23,2026-T2,Faible,10,True,True
+BEN-0175,F,38,Retourné,Zone A - Site de déplacés (PDI),Détresse psychosociale sévère,Non,Référencement multisectoriel,0,2024-11-29,2024-T4,2025-04-22,Clôturé,,4.7,77.0,77,2025-T1,Eleve,2,False,False
+BEN-0176,F,2,Déplacé interne (PDI),Zone E - Zone frontalière,Séparation familiale,Non,Gestion de cas individuelle,0,2022-06-13,2022-T2,2024-04-08,Clôturé,,21.8,45.2,29,2024-T1,Faible,8,False,True
+BEN-0177,M,79,Réfugié,Zone A - Site de déplacés (PDI),Personne en situation de handicap,Oui,Référencement santé mentale,0,2022-03-28,2022-T1,2024-05-18,Clôturé,,25.7,43.0,43,2024-T1,Moyen,9,False,True
+BEN-0178,F,18,Communauté hôte,Zone E - Zone frontalière,Risque d'exploitation et abus (PEAS),Non,Réunification familiale,0,2024-04-11,2024-T2,2026-07-17,Clôturé,,27.2,47.1,14,2026-T3,Faible,10,True,True
+BEN-0179,F,0,Retourné,Zone C - Camp de réfugiés,Séparation familiale,Oui,Gestion de cas individuelle,0,2023-04-29,2023-T2,2025-07-17,Clôturé,,26.6,22.9,5,2025-T2,Faible,9,False,True
+BEN-0180,F,78,Réfugié,Zone A - Site de déplacés (PDI),Personne âgée à besoins spécifiques,Non,Référencement santé mentale,0,2022-06-07,2022-T2,2025-07-25,Clôturé,,37.6,52.6,17,2025-T2,Faible,13,False,True
+BEN-0181,M,70,Déplacé interne (PDI),Zone A - Site de déplacés (PDI),Personne âgée à besoins spécifiques,Non,Référencement santé mentale,0,2024-11-26,2024-T4,2025-05-25,Clôturé,,5.9,65.0,61,2025-T1,Moyen,2,False,False
+BEN-0182,M,35,Réfugié,Zone A - Site de déplacés (PDI),Personne en situation de handicap,Oui,Réunification familiale,0,2024-10-02,2024-T4,2025-04-18,Clôturé,,6.5,57.3,49,2025-T2,Moyen,3,False,False
+BEN-0183,F,42,Communauté hôte,Zone D - Zone rurale,Détresse psychosociale sévère,Non,Référencement multisectoriel,0,2023-10-17,2023-T4,2025-12-11,Clôturé,,25.8,53.2,56,2025-T4,Moyen,9,False,True
+BEN-0184,F,46,Déplacé interne (PDI),Zone B - Zone urbaine,Survivant(e) de violence basée sur le genre (VBG),Non,Réunification familiale,0,2025-07-30,2025-T3,2026-04-01,Clôturé,,8.0,92.3,90,2026-T1,Eleve,3,False,False
+BEN-0185,M,25,Déplacé interne (PDI),Zone D - Zone rurale,Ménage dirigé par une femme,Non,Assistance juridique,0,2025-02-08,2025-T1,,Actif,,17.2,41.2,29,2026-T2,Faible,6,True,False
+BEN-0186,F,53,Déplacé interne (PDI),Zone E - Zone frontalière,Ménage dirigé par une femme,Non,Réunification familiale,0,2026-01-12,2026-T1,,Actif,,6.1,47.7,35,2026-T3,Faible,3,True,False
+BEN-0187,F,44,Communauté hôte,Zone A - Site de déplacés (PDI),Ménage dirigé par une femme,Non,Référencement santé mentale,0,2024-08-12,2024-T3,,Actif,,23.2,34.0,11,2026-T2,Faible,8,True,True
+BEN-0188,M,88,Réfugié,Zone C - Camp de réfugiés,Personne âgée à besoins spécifiques,Non,Appui psychosocial (PSS),0,2024-06-05,2024-T2,2024-09-29,Clôturé,,3.8,76.0,67,2024-T3,Moyen,2,False,False
+BEN-0189,F,47,Déplacé interne (PDI),Zone A - Site de déplacés (PDI),Détresse psychosociale sévère,Non,Assistance juridique,0,2024-11-28,2024-T4,,Actif,,19.6,21.3,23,2026-T2,Faible,7,True,True
+BEN-0190,F,30,Déplacé interne (PDI),Zone E - Zone frontalière,Détresse psychosociale sévère,Non,Assistance monétaire (cash-based intervention),46,2024-12-28,2024-T4,2026-01-20,Clôturé,,12.7,86.6,79,2025-T4,Eleve,5,False,False
+BEN-0191,F,23,Retourné,Zone C - Camp de réfugiés,Risque d'exploitation et abus (PEAS),Non,Référencement multisectoriel,0,2025-02-28,2025-T1,2026-07-15,Clôturé,,16.5,53.2,26,2026-T2,Faible,6,True,False
+BEN-0192,M,14,Déplacé interne (PDI),Zone D - Zone rurale,Survivant(e) de violence basée sur le genre (VBG),Non,Assistance monétaire (cash-based intervention),88,2024-05-03,2024-T2,2024-08-02,Clôturé,,3.0,78.0,78,2024-T2,Eleve,1,False,False
+BEN-0193,F,48,Réfugié,Zone E - Zone frontalière,Détresse psychosociale sévère,Non,Réunification familiale,0,2024-04-11,2024-T2,2024-08-23,Clôturé,,4.4,74.0,76,2024-T3,Eleve,2,False,False
+BEN-0194,F,5,Déplacé interne (PDI),Zone C - Camp de réfugiés,Séparation familiale,Non,Assistance juridique,0,2026-01-11,2026-T1,,Actif,,6.2,84.0,77,2026-T3,Eleve,3,True,False
+BEN-0195,M,40,Déplacé interne (PDI),Zone A - Site de déplacés (PDI),Absence de documentation civile,Non,Assistance juridique,0,2023-05-11,2023-T2,2025-01-07,Clôturé,,19.9,58.6,68,2024-T4,Moyen,7,False,True
+BEN-0196,F,27,Déplacé interne (PDI),Zone B - Zone urbaine,Ménage dirigé par une femme,Non,Appui psychosocial (PSS),0,2022-11-24,2022-T4,2026-04-20,Clôturé,,40.8,42.6,6,2026-T1,Faible,14,False,True
+BEN-0197,M,6,Réfugié,Zone C - Camp de réfugiés,Séparation familiale,Non,Assistance juridique,0,2024-10-15,2024-T4,2026-01-20,Clôturé,,15.2,67.0,70,2026-T1,Moyen,6,False,False
+BEN-0198,F,33,Déplacé interne (PDI),Zone B - Zone urbaine,Ménage dirigé par une femme,Non,Référencement multisectoriel,0,2025-09-01,2025-T3,,Actif,,10.5,74.8,75,2026-T2,Eleve,4,True,False
+BEN-0199,M,3,Communauté hôte,Zone C - Camp de réfugiés,Personne en situation de handicap,Oui,Réunification familiale,0,2024-01-20,2024-T1,,Actif,,29.9,39.6,17,2026-T2,Faible,10,True,True
+BEN-0200,F,72,Déplacé interne (PDI),Zone C - Camp de réfugiés,Personne âgée à besoins spécifiques,Non,Référencement santé mentale,0,2024-10-29,2024-T4,2026-07-14,Clôturé,,20.5,44.6,36,2026-T2,Faible,7,True,True
+BEN-0201,F,80,Déplacé interne (PDI),Zone E - Zone frontalière,Personne en situation de handicap,Oui,Référencement multisectoriel,0,2023-11-26,2023-T4,2025-02-02,Clôturé,,14.3,70.4,62,2024-T4,Moyen,5,False,False
+BEN-0202,M,6,Déplacé interne (PDI),Zone B - Zone urbaine,Séparation familiale,Oui,Réunification familiale,0,2023-11-14,2023-T4,,Actif,,32.1,70.0,62,2026-T2,Moyen,11,True,True
+BEN-0203,F,27,Déplacé interne (PDI),Zone C - Camp de réfugiés,Ménage dirigé par une femme,Non,Appui psychosocial (PSS),0,2024-03-15,2024-T1,,Actif,,28.1,73.9,55,2026-T2,Moyen,10,True,True
+BEN-0204,M,9,Réfugié,Zone C - Camp de réfugiés,Séparation familiale,Non,Assistance monétaire (cash-based intervention),72,2023-09-06,2023-T3,2023-11-22,Clôturé,,2.5,81.0,81,2023-T3,Eleve,1,False,False
+BEN-0205,M,63,Retourné,Zone C - Camp de réfugiés,Personne âgée à besoins spécifiques,Non,Réunification familiale,0,2025-07-12,2025-T3,2026-05-10,Clôturé,,9.9,72.5,64,2026-T2,Moyen,4,True,False
+BEN-0206,M,76,Réfugié,Zone D - Zone rurale,Personne en situation de handicap,Oui,Appui psychosocial (PSS),0,2024-12-09,2024-T4,,Actif,,19.3,47.7,22,2026-T2,Faible,7,True,True
+BEN-0207,F,17,Déplacé interne (PDI),Zone C - Camp de réfugiés,Risque d'exploitation et abus (PEAS),Non,Gestion de cas individuelle,0,2023-01-26,2023-T1,2024-12-28,Clôturé,,23.1,20.6,10,2024-T4,Faible,8,False,True
+BEN-0208,F,44,Retourné,Zone B - Zone urbaine,Ménage dirigé par une femme,Non,Référencement multisectoriel,0,2026-02-15,2026-T1,,Actif,,5.0,97.0,98,2026-T2,Eleve,2,True,False
+BEN-0209,F,16,Retourné,Zone B - Zone urbaine,Séparation familiale,Non,Assistance juridique,0,2022-12-21,2022-T4,2026-02-14,Clôturé,,37.8,25.1,5,2025-T4,Faible,13,False,True
+BEN-0210,M,71,Retourné,Zone E - Zone frontalière,Personne âgée à besoins spécifiques,Non,Assistance juridique,0,2025-06-03,2025-T2,,Actif,,13.5,86.0,83,2026-T2,Eleve,5,True,False
+BEN-0211,M,35,Communauté hôte,Zone A - Site de déplacés (PDI),Absence de documentation civile,Non,Assistance juridique,0,2025-12-14,2025-T4,2026-06-17,Clôturé,,6.1,56.3,41,2026-T2,Moyen,3,True,False
+BEN-0212,M,71,Retourné,Zone E - Zone frontalière,Personne âgée à besoins spécifiques,Non,Assistance monétaire (cash-based intervention),75,2025-10-17,2025-T4,,Actif,,9.0,56.8,34,2026-T3,Faible,4,True,False
+BEN-0213,M,63,Déplacé interne (PDI),Zone B - Zone urbaine,Détresse psychosociale sévère,Non,Assistance juridique,0,2024-06-24,2024-T2,,Actif,,24.8,73.3,53,2026-T2,Moyen,9,True,True
+BEN-0214,F,6,Communauté hôte,Zone C - Camp de réfugiés,Séparation familiale,Non,Appui psychosocial (PSS),0,2022-08-12,2022-T3,2026-01-24,Clôturé,,41.4,21.2,5,2025-T4,Faible,14,False,True
+BEN-0215,M,8,Réfugié,Zone C - Camp de réfugiés,Personne en situation de handicap,Oui,Gestion de cas individuelle,0,2022-07-25,2022-T3,2025-05-17,Clôturé,,33.7,40.8,25,2025-T2,Faible,12,False,True
+BEN-0216,F,4,Communauté hôte,Zone C - Camp de réfugiés,Enfant séparé ou non accompagné,Non,Référencement santé mentale,0,2024-09-04,2024-T3,,Actif,,22.4,31.2,5,2026-T2,Faible,8,True,True
+BEN-0217,F,9,Communauté hôte,Zone C - Camp de réfugiés,Séparation familiale,Non,Assistance monétaire (cash-based intervention),47,2023-04-21,2023-T2,2023-09-04,Clôturé,,4.5,72.0,70,2023-T3,Moyen,2,False,False
+BEN-0218,F,29,Communauté hôte,Zone A - Site de déplacés (PDI),Ménage dirigé par une femme,Non,Appui psychosocial (PSS),0,2026-03-14,2026-T1,,Actif,,4.1,45.0,45,2026-T2,Moyen,2,True,False
+BEN-0219,F,20,Déplacé interne (PDI),Zone C - Camp de réfugiés,Absence de documentation civile,Non,Assistance juridique,0,2024-07-19,2024-T3,,Actif,,24.0,41.8,27,2026-T2,Faible,8,True,True
+BEN-0220,F,49,Réfugié,Zone A - Site de déplacés (PDI),Ménage dirigé par une femme,Non,Référencement multisectoriel,0,2022-08-19,2022-T3,2025-05-14,Clôturé,,32.8,76.5,74,2025-T1,Eleve,11,False,True
+BEN-0221,F,10,Déplacé interne (PDI),Zone B - Zone urbaine,Risque d'exploitation et abus (PEAS),Non,Appui psychosocial (PSS),0,2022-12-26,2022-T4,2025-06-03,Clôturé,,29.2,39.5,5,2025-T1,Faible,10,False,True
+BEN-0222,F,46,Déplacé interne (PDI),Zone B - Zone urbaine,Détresse psychosociale sévère,Non,Référencement santé mentale,0,2023-10-25,2023-T4,,Actif,,32.8,50.0,27,2026-T2,Faible,11,True,True
+BEN-0223,F,36,Communauté hôte,Zone D - Zone rurale,Survivant(e) de violence basée sur le genre (VBG),Non,Réunification familiale,0,2025-03-19,2025-T1,2026-04-17,Clôturé,,12.9,73.2,52,2026-T1,Moyen,5,False,False
+BEN-0224,F,67,Déplacé interne (PDI),Zone A - Site de déplacés (PDI),Personne âgée à besoins spécifiques,Non,Assistance monétaire (cash-based intervention),113,2025-12-11,2025-T4,,Actif,,7.2,61.3,51,2026-T2,Moyen,3,True,False
+BEN-0225,F,9,Communauté hôte,Zone A - Site de déplacés (PDI),Enfant séparé ou non accompagné,Non,Référencement santé mentale,0,2026-03-12,2026-T1,,Actif,,4.2,81.5,76,2026-T2,Eleve,2,True,False
+BEN-0226,F,82,Réfugié,Zone C - Camp de réfugiés,Personne âgée à besoins spécifiques,Non,Appui psychosocial (PSS),0,2023-05-22,2023-T2,2024-01-04,Clôturé,,7.5,89.0,88,2023-T4,Eleve,3,False,False
+BEN-0227,F,51,Réfugié,Zone A - Site de déplacés (PDI),Ménage dirigé par une femme,Oui,Assistance monétaire (cash-based intervention),44,2024-11-01,2024-T4,2026-07-03,Clôturé,,20.0,75.3,58,2026-T2,Moyen,7,True,True
+BEN-0228,F,16,Retourné,Zone C - Camp de réfugiés,Enfant séparé ou non accompagné,Non,Assistance monétaire (cash-based intervention),83,2024-07-01,2024-T3,,Actif,,24.5,34.8,16,2026-T3,Faible,9,True,True
+BEN-0229,F,13,Réfugié,Zone A - Site de déplacés (PDI),Enfant séparé ou non accompagné,Non,Réunification familiale,0,2022-02-14,2022-T1,2022-04-21,Clôturé,,2.2,56.0,56,2022-T1,Moyen,1,False,False
+BEN-0230,F,2,Déplacé interne (PDI),Zone B - Zone urbaine,Séparation familiale,Non,Gestion de cas individuelle,0,2024-08-24,2024-T3,2025-12-15,Clôturé,,15.7,44.2,29,2025-T4,Faible,6,False,False
+BEN-0231,M,4,Réfugié,Zone E - Zone frontalière,Enfant séparé ou non accompagné,Non,Référencement santé mentale,0,2024-07-07,2024-T3,,Actif,,24.3,48.1,28,2026-T3,Faible,9,True,True
+BEN-0232,F,42,Communauté hôte,Zone E - Zone frontalière,Absence de documentation civile,Non,Référencement multisectoriel,0,2023-12-14,2023-T4,2025-08-15,Clôturé,,20.0,57.1,35,2025-T2,Faible,7,False,True
+BEN-0233,F,26,Déplacé interne (PDI),Zone A - Site de déplacés (PDI),Ménage dirigé par une femme,Oui,Assistance juridique,0,2024-08-06,2024-T3,,Actif,,23.4,42.0,22,2026-T2,Faible,8,True,True
+BEN-0234,F,52,Réfugié,Zone A - Site de déplacés (PDI),Ménage dirigé par une femme,Non,Appui psychosocial (PSS),0,2026-01-24,2026-T1,,Actif,,5.7,55.0,57,2026-T2,Moyen,2,True,False
+BEN-0235,F,38,Communauté hôte,Zone E - Zone frontalière,Survivant(e) de violence basée sur le genre (VBG),Non,Gestion de cas individuelle,0,2022-07-26,2022-T3,2025-03-26,Clôturé,,32.0,82.6,84,2025-T1,Eleve,11,False,True
+BEN-0236,F,6,Réfugié,Zone A - Site de déplacés (PDI),Risque d'exploitation et abus (PEAS),Non,Référencement multisectoriel,0,2022-04-26,2022-T2,2024-02-07,Clôturé,,21.4,35.2,28,2024-T1,Faible,8,False,True
+BEN-0237,F,75,Retourné,Zone C - Camp de réfugiés,Personne en situation de handicap,Oui,Assistance juridique,0,2023-05-01,2023-T2,2024-04-18,Clôturé,,11.6,70.5,77,2024-T1,Eleve,4,False,False
+BEN-0238,F,51,Déplacé interne (PDI),Zone B - Zone urbaine,Absence de documentation civile,Non,Réunification familiale,0,2022-12-25,2022-T4,2025-07-16,Clôturé,,30.7,29.5,10,2025-T2,Faible,11,False,True
+BEN-0239,M,6,Retourné,Zone E - Zone frontalière,Risque d'exploitation et abus (PEAS),Non,Assistance juridique,0,2025-11-27,2025-T4,,Actif,,7.7,29.3,15,2026-T2,Faible,3,True,False
+BEN-0240,F,12,Déplacé interne (PDI),Zone C - Camp de réfugiés,Enfant séparé ou non accompagné,Non,Référencement multisectoriel,0,2025-12-20,2025-T4,2026-06-16,Clôturé,,5.8,78.5,80,2026-T1,Eleve,2,False,False
+BEN-0241,F,53,Réfugié,Zone B - Zone urbaine,Absence de documentation civile,Non,Assistance juridique,0,2023-02-21,2023-T1,2023-09-30,Clôturé,,7.3,78.3,74,2023-T3,Eleve,3,False,False
+BEN-0242,F,41,Déplacé interne (PDI),Zone D - Zone rurale,Absence de documentation civile,Non,Réunification familiale,0,2025-05-23,2025-T2,,Actif,,13.8,57.6,50,2026-T2,Moyen,5,True,False
+BEN-0243,M,26,Retourné,Zone C - Camp de réfugiés,Détresse psychosociale sévère,Non,Appui psychosocial (PSS),0,2023-11-13,2023-T4,2024-01-27,Clôturé,,2.5,96.0,96,2023-T4,Eleve,1,False,False
+BEN-0244,M,6,Communauté hôte,Zone A - Site de déplacés (PDI),Enfant séparé ou non accompagné,Non,Appui psychosocial (PSS),0,2025-11-25,2025-T4,,Actif,,7.7,82.0,89,2026-T2,Eleve,3,True,False
+BEN-0245,M,7,Déplacé interne (PDI),Zone D - Zone rurale,Enfant séparé ou non accompagné,Non,Assistance juridique,0,2023-09-24,2023-T3,2025-05-01,Clôturé,,19.2,51.9,28,2025-T1,Faible,7,False,True
+BEN-0246,F,43,Réfugié,Zone E - Zone frontalière,Détresse psychosociale sévère,Non,Appui psychosocial (PSS),0,2024-01-30,2024-T1,2024-05-15,Clôturé,,3.5,70.0,65,2024-T2,Moyen,2,False,False
+BEN-0247,M,12,Réfugié,Zone A - Site de déplacés (PDI),Risque d'exploitation et abus (PEAS),Non,Réunification familiale,0,2024-05-05,2024-T2,2025-01-20,Clôturé,,8.5,59.3,52,2024-T4,Moyen,3,False,False
+BEN-0248,M,72,Réfugié,Zone A - Site de déplacés (PDI),Personne âgée à besoins spécifiques,Non,Assistance juridique,0,2023-06-12,2023-T2,2026-05-07,Clôturé,,34.8,35.0,5,2026-T1,Faible,12,False,True
+BEN-0249,M,59,Retourné,Zone C - Camp de réfugiés,Absence de documentation civile,Non,Appui psychosocial (PSS),0,2026-01-15,2026-T1,,Actif,,6.0,59.0,57,2026-T3,Moyen,3,True,False
+BEN-0250,M,17,Réfugié,Zone E - Zone frontalière,Enfant séparé ou non accompagné,Non,Gestion de cas individuelle,0,2025-09-30,2025-T3,2025-11-30,Clôturé,,2.0,59.0,59,2025-T3,Moyen,1,False,False
+BEN-0251,F,58,Déplacé interne (PDI),Zone D - Zone rurale,Ménage dirigé par une femme,Non,Assistance juridique,0,2022-05-04,2022-T2,2026-03-29,Clôturé,,46.8,53.9,17,2026-T1,Faible,16,False,True
+BEN-0252,M,48,Réfugié,Zone A - Site de déplacés (PDI),Absence de documentation civile,Non,Gestion de cas individuelle,0,2024-12-20,2024-T4,,Actif,,18.9,39.1,12,2026-T2,Faible,7,True,True
+BEN-0253,F,36,Retourné,Zone D - Zone rurale,Ménage dirigé par une femme,Non,Appui psychosocial (PSS),0,2022-08-08,2022-T3,,Actif,,47.3,59.1,12,2026-T2,Faible,16,True,True
+BEN-0254,F,33,Communauté hôte,Zone C - Camp de réfugiés,Ménage dirigé par une femme,Non,Référencement santé mentale,0,2022-06-11,2022-T2,2024-11-18,Clôturé,,29.3,50.1,12,2024-T3,Faible,10,False,True
+BEN-0255,M,33,Retourné,Zone A - Site de déplacés (PDI),Ménage dirigé par une femme,Non,Réunification familiale,0,2025-08-23,2025-T3,,Actif,,10.8,66.8,56,2026-T2,Moyen,4,True,False
+BEN-0256,F,36,Réfugié,Zone C - Camp de réfugiés,Survivant(e) de violence basée sur le genre (VBG),Non,Gestion de cas individuelle,0,2024-10-20,2024-T4,,Actif,,20.9,57.1,45,2026-T2,Moyen,7,True,True
+BEN-0257,F,15,Déplacé interne (PDI),Zone E - Zone frontalière,Risque d'exploitation et abus (PEAS),Non,Gestion de cas individuelle,0,2023-04-16,2023-T2,2026-02-12,Clôturé,,33.9,65.4,82,2026-T1,Eleve,12,False,True
+BEN-0258,M,11,Réfugié,Zone B - Zone urbaine,Personne en situation de handicap,Oui,Réunification familiale,0,2022-03-09,2022-T1,2024-02-11,Clôturé,,23.1,76.8,40,2023-T4,Moyen,8,False,True
+BEN-0259,F,25,Retourné,Zone D - Zone rurale,Survivant(e) de violence basée sur le genre (VBG),Non,Gestion de cas individuelle,0,2023-09-05,2023-T3,2024-07-07,Clôturé,,10.1,41.2,21,2024-T2,Faible,4,False,False
+BEN-0260,M,17,Déplacé interne (PDI),Zone C - Camp de réfugiés,Risque d'exploitation et abus (PEAS),Non,Référencement multisectoriel,0,2025-11-12,2025-T4,,Actif,,8.1,63.0,50,2026-T2,Moyen,3,True,False
+BEN-0261,F,40,Communauté hôte,Zone C - Camp de réfugiés,Ménage dirigé par une femme,Non,Référencement multisectoriel,0,2025-06-11,2025-T2,,Actif,,13.2,56.0,49,2026-T2,Moyen,5,True,False
+BEN-0262,F,38,Communauté hôte,Zone B - Zone urbaine,Ménage dirigé par une femme,Non,Assistance juridique,0,2025-02-06,2025-T1,,Actif,,17.3,80.2,73,2026-T2,Eleve,6,True,False
+BEN-0263,F,55,Réfugié,Zone A - Site de déplacés (PDI),Ménage dirigé par une femme,Non,Réunification familiale,0,2022-05-31,2022-T2,2023-06-10,Clôturé,,12.3,94.0,94,2023-T2,Eleve,5,False,False
+BEN-0264,M,85,Déplacé interne (PDI),Zone D - Zone rurale,Personne âgée à besoins spécifiques,Non,Gestion de cas individuelle,0,2023-09-24,2023-T3,2026-01-10,Clôturé,,27.6,28.2,18,2025-T4,Faible,10,False,True
+BEN-0265,F,18,Réfugié,Zone C - Camp de réfugiés,Personne en situation de handicap,Oui,Assistance monétaire (cash-based intervention),70,2024-04-15,2024-T2,2024-09-13,Clôturé,,5.0,82.5,80,2024-T3,Eleve,2,False,False
+BEN-0266,F,24,Déplacé interne (PDI),Zone B - Zone urbaine,Risque d'exploitation et abus (PEAS),Non,Référencement santé mentale,0,2022-06-23,2022-T2,2025-10-10,Clôturé,,39.6,38.2,25,2025-T3,Faible,14,False,True
+BEN-0267,M,33,Déplacé interne (PDI),Zone A - Site de déplacés (PDI),Absence de documentation civile,Non,Assistance juridique,0,2023-07-04,2023-T3,2024-01-09,Clôturé,,6.2,73.7,72,2024-T1,Eleve,3,False,False
+BEN-0268,F,8,Déplacé interne (PDI),Zone C - Camp de réfugiés,Enfant séparé ou non accompagné,Non,Appui psychosocial (PSS),0,2026-01-16,2026-T1,,Actif,,6.0,71.0,63,2026-T3,Moyen,3,True,False
+BEN-0269,F,11,Déplacé interne (PDI),Zone A - Site de déplacés (PDI),Risque d'exploitation et abus (PEAS),Non,Référencement multisectoriel,0,2025-06-24,2025-T2,,Actif,,12.8,42.4,23,2026-T2,Faible,5,True,False
+BEN-0270,F,42,Communauté hôte,Zone D - Zone rurale,Détresse psychosociale sévère,Non,Appui psychosocial (PSS),0,2023-09-08,2023-T3,2026-07-04,Clôturé,,33.8,55.8,7,2026-T2,Faible,12,True,True
+BEN-0271,F,15,Communauté hôte,Zone E - Zone frontalière,Séparation familiale,Non,Réunification familiale,0,2025-07-20,2025-T3,,Actif,,11.9,77.8,83,2026-T2,Eleve,4,True,False
+BEN-0272,F,12,Retourné,Zone B - Zone urbaine,Risque d'exploitation et abus (PEAS),Non,Assistance monétaire (cash-based intervention),48,2023-02-14,2023-T1,2026-05-06,Clôturé,,38.7,59.7,35,2026-T1,Faible,13,False,True
+BEN-0273,F,17,Communauté hôte,Zone D - Zone rurale,Séparation familiale,Non,Référencement multisectoriel,0,2023-08-20,2023-T3,,Actif,,34.9,25.6,5,2026-T2,Faible,12,True,True
+BEN-0274,F,38,Déplacé interne (PDI),Zone A - Site de déplacés (PDI),Survivant(e) de violence basée sur le genre (VBG),Non,Appui psychosocial (PSS),0,2026-01-04,2026-T1,,Actif,,6.4,77.7,77,2026-T3,Eleve,3,True,False
+BEN-0275,M,74,Réfugié,Zone C - Camp de réfugiés,Personne âgée à besoins spécifiques,Non,Référencement multisectoriel,0,2025-11-17,2025-T4,,Actif,,8.0,57.3,53,2026-T2,Moyen,3,True,False
+BEN-0276,F,35,Réfugié,Zone D - Zone rurale,Survivant(e) de violence basée sur le genre (VBG),Non,Gestion de cas individuelle,0,2023-05-24,2023-T2,2025-07-19,Clôturé,,25.9,56.2,48,2025-T2,Moyen,9,False,True
+BEN-0277,M,1,Réfugié,Zone C - Camp de réfugiés,Enfant séparé ou non accompagné,Non,Assistance juridique,0,2024-05-31,2024-T2,2024-11-07,Clôturé,,5.3,64.5,68,2024-T3,Moyen,2,False,False
+BEN-0278,M,67,Retourné,Zone C - Camp de réfugiés,Personne en situation de handicap,Oui,Appui psychosocial (PSS),0,2024-07-01,2024-T3,2025-12-17,Clôturé,,17.5,71.3,59,2025-T4,Moyen,6,False,False
+BEN-0279,M,51,Communauté hôte,Zone A - Site de déplacés (PDI),Détresse psychosociale sévère,Non,Assistance juridique,0,2024-05-01,2024-T2,,Actif,,26.5,72.1,65,2026-T2,Moyen,9,True,True
+BEN-0280,F,21,Retourné,Zone B - Zone urbaine,Survivant(e) de violence basée sur le genre (VBG),Non,Assistance juridique,0,2024-09-02,2024-T3,2026-02-07,Clôturé,,17.2,39.3,13,2025-T4,Faible,6,False,False
+BEN-0281,F,69,Déplacé interne (PDI),Zone D - Zone rurale,Personne âgée à besoins spécifiques,Non,Gestion de cas individuelle,0,2025-10-18,2025-T4,,Actif,,9.0,75.5,56,2026-T3,Moyen,4,True,False
+BEN-0282,F,65,Déplacé interne (PDI),Zone A - Site de déplacés (PDI),Absence de documentation civile,Non,Référencement santé mentale,0,2023-04-20,2023-T2,2024-06-30,Clôturé,,14.4,66.6,49,2024-T2,Moyen,5,False,False
+BEN-0283,F,13,Communauté hôte,Zone D - Zone rurale,Enfant séparé ou non accompagné,Non,Référencement santé mentale,0,2024-03-07,2024-T1,2024-12-11,Clôturé,,9.2,79.0,72,2024-T4,Eleve,4,False,False
+BEN-0284,M,2,Réfugié,Zone D - Zone rurale,Enfant séparé ou non accompagné,Non,Appui psychosocial (PSS),0,2024-07-26,2024-T3,2026-02-07,Clôturé,,18.4,95.0,82,2026-T1,Eleve,7,False,True
+BEN-0285,F,58,Déplacé interne (PDI),Zone B - Zone urbaine,Ménage dirigé par une femme,Non,Assistance juridique,0,2024-07-26,2024-T3,,Actif,,23.7,35.4,5,2026-T2,Faible,8,True,True
+BEN-0286,M,59,Réfugié,Zone E - Zone frontalière,Détresse psychosociale sévère,Non,Assistance juridique,0,2022-08-30,2022-T3,2023-06-25,Clôturé,,9.8,92.5,100,2023-T2,Eleve,4,False,False
+BEN-0287,M,4,Déplacé interne (PDI),Zone B - Zone urbaine,Enfant séparé ou non accompagné,Non,Appui psychosocial (PSS),0,2024-09-23,2024-T3,,Actif,,21.8,70.5,47,2026-T2,Moyen,8,True,True
+BEN-0288,M,5,Déplacé interne (PDI),Zone C - Camp de réfugiés,Séparation familiale,Non,Référencement santé mentale,0,2025-06-22,2025-T2,2026-02-20,Clôturé,,8.0,86.3,78,2025-T4,Eleve,3,False,False
+BEN-0289,F,49,Communauté hôte,Zone D - Zone rurale,Absence de documentation civile,Non,Référencement santé mentale,0,2024-04-17,2024-T2,,Actif,,27.0,50.3,10,2026-T3,Faible,10,True,True
+BEN-0290,F,46,Déplacé interne (PDI),Zone A - Site de déplacés (PDI),Ménage dirigé par une femme,Non,Assistance juridique,0,2022-03-08,2022-T1,2025-05-12,Clôturé,,38.1,38.5,5,2025-T1,Faible,13,False,True
+BEN-0291,M,60,Réfugié,Zone D - Zone rurale,Personne en situation de handicap,Oui,Assistance monétaire (cash-based intervention),94,2022-08-20,2022-T3,2024-04-19,Clôturé,,20.0,87.9,75,2024-T1,Eleve,7,False,True
+BEN-0292,F,37,Retourné,Zone D - Zone rurale,Détresse psychosociale sévère,Non,Appui psychosocial (PSS),0,2024-05-20,2024-T2,2026-05-19,Clôturé,,24.0,77.6,70,2026-T1,Moyen,8,False,True
+BEN-0293,M,9,Déplacé interne (PDI),Zone A - Site de déplacés (PDI),Séparation familiale,Non,Gestion de cas individuelle,0,2024-06-18,2024-T2,,Actif,,25.0,49.8,18,2026-T2,Faible,9,True,True
+BEN-0294,F,7,Retourné,Zone D - Zone rurale,Enfant séparé ou non accompagné,Non,Assistance monétaire (cash-based intervention),103,2025-07-19,2025-T3,,Actif,,12.0,63.8,43,2026-T2,Moyen,4,True,False
+BEN-0295,M,6,Réfugié,Zone D - Zone rurale,Enfant séparé ou non accompagné,Non,Assistance monétaire (cash-based intervention),62,2025-01-08,2025-T1,2026-03-04,Clôturé,,13.8,91.4,87,2026-T1,Eleve,5,False,False
+BEN-0296,M,36,Communauté hôte,Zone C - Camp de réfugiés,Personne en situation de handicap,Oui,Référencement multisectoriel,0,2022-07-15,2022-T3,2025-01-02,Clôturé,,29.6,40.7,8,2024-T4,Faible,10,False,True
+BEN-0297,M,35,Communauté hôte,Zone A - Site de déplacés (PDI),Absence de documentation civile,Non,Réunification familiale,0,2023-10-22,2023-T4,,Actif,,32.9,35.3,5,2026-T2,Faible,11,True,True
+BEN-0298,F,57,Réfugié,Zone A - Site de déplacés (PDI),Détresse psychosociale sévère,Non,Référencement santé mentale,0,2024-07-14,2024-T3,2024-12-16,Clôturé,,5.1,83.5,86,2024-T4,Eleve,2,False,False
+BEN-0299,F,35,Réfugié,Zone E - Zone frontalière,Ménage dirigé par une femme,Non,Assistance monétaire (cash-based intervention),118,2022-01-06,2022-T1,,Actif,,54.3,17.6,5,2026-T3,Faible,19,True,True
+BEN-0300,F,41,Communauté hôte,Zone C - Camp de réfugiés,Survivant(e) de violence basée sur le genre (VBG),Non,Référencement santé mentale,0,2023-03-23,2023-T1,,Actif,,39.9,26.9,20,2026-T2,Faible,14,True,True

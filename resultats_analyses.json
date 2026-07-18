@@ -1,0 +1,3295 @@
+{
+  "Q1": {
+    "question": "Combien de beneficiaires sont actuellement actifs dans le programme de protection ?",
+    "data": [
+      {
+        "beneficiaires_actifs": 111
+      }
+    ]
+  },
+  "Q2": {
+    "question": "Combien de sorties (clotures de cas) avons-nous eu sur les 12 derniers mois ?",
+    "data": [
+      {
+        "sorties_12_derniers_mois": 88
+      }
+    ]
+  },
+  "Q3": {
+    "question": "Quelles zones d'intervention ont le taux de sortie le plus eleve ?",
+    "data": [
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "total_beneficiaires": 46,
+        "total_sorties": 31,
+        "taux_sortie_pct": 67.4
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "total_beneficiaires": 84,
+        "total_sorties": 54,
+        "taux_sortie_pct": 64.3
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "total_beneficiaires": 55,
+        "total_sorties": 35,
+        "taux_sortie_pct": 63.6
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "total_beneficiaires": 44,
+        "total_sorties": 27,
+        "taux_sortie_pct": 61.4
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "total_beneficiaires": 71,
+        "total_sorties": 42,
+        "taux_sortie_pct": 59.2
+      }
+    ]
+  },
+  "Q4": {
+    "question": "Quel est le budget moyen alloue par zone d'intervention ?",
+    "data": [
+      {
+        "budget_moyen_usd": 322400.0,
+        "budget_min_usd": 165000,
+        "budget_max_usd": 510000,
+        "nb_zones": 5
+      }
+    ]
+  },
+  "Q5": {
+    "question": "Quels beneficiaires sont pris en charge depuis plus de 18 mois (cas chroniques) ?",
+    "data": [
+      {
+        "id_beneficiaire": "BEN-0299",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 54.3
+      },
+      {
+        "id_beneficiaire": "BEN-0076",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Personne en situation de handicap",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 51.4
+      },
+      {
+        "id_beneficiaire": "BEN-0028",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Survivant(e) de violence basée sur le genre (VBG)",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 50.7
+      },
+      {
+        "id_beneficiaire": "BEN-0020",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Survivant(e) de violence basée sur le genre (VBG)",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 50.0
+      },
+      {
+        "id_beneficiaire": "BEN-0045",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 49.8
+      },
+      {
+        "id_beneficiaire": "BEN-0006",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Détresse psychosociale sévère",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 49.1
+      },
+      {
+        "id_beneficiaire": "BEN-0162",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Personne en situation de handicap",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 48.4
+      },
+      {
+        "id_beneficiaire": "BEN-0078",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 48.1
+      },
+      {
+        "id_beneficiaire": "BEN-0101",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 48.0
+      },
+      {
+        "id_beneficiaire": "BEN-0253",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 47.3
+      },
+      {
+        "id_beneficiaire": "BEN-0251",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 46.8
+      },
+      {
+        "id_beneficiaire": "BEN-0059",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 45.9
+      },
+      {
+        "id_beneficiaire": "BEN-0094",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Personne en situation de handicap",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 45.3
+      },
+      {
+        "id_beneficiaire": "BEN-0050",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 44.3
+      },
+      {
+        "id_beneficiaire": "BEN-0136",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 43.5
+      },
+      {
+        "id_beneficiaire": "BEN-0155",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Séparation familiale",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 42.4
+      },
+      {
+        "id_beneficiaire": "BEN-0012",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 42.1
+      },
+      {
+        "id_beneficiaire": "BEN-0098",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Séparation familiale",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 41.7
+      },
+      {
+        "id_beneficiaire": "BEN-0214",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Séparation familiale",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 41.4
+      },
+      {
+        "id_beneficiaire": "BEN-0196",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 40.8
+      },
+      {
+        "id_beneficiaire": "BEN-0159",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Risque d'exploitation et abus (PEAS)",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 40.3
+      },
+      {
+        "id_beneficiaire": "BEN-0300",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Survivant(e) de violence basée sur le genre (VBG)",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 39.9
+      },
+      {
+        "id_beneficiaire": "BEN-0266",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Risque d'exploitation et abus (PEAS)",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 39.6
+      },
+      {
+        "id_beneficiaire": "BEN-0272",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Risque d'exploitation et abus (PEAS)",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 38.7
+      },
+      {
+        "id_beneficiaire": "BEN-0158",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Détresse psychosociale sévère",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 38.5
+      },
+      {
+        "id_beneficiaire": "BEN-0156",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 38.3
+      },
+      {
+        "id_beneficiaire": "BEN-0290",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 38.1
+      },
+      {
+        "id_beneficiaire": "BEN-0209",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Séparation familiale",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 37.8
+      },
+      {
+        "id_beneficiaire": "BEN-0180",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 37.6
+      },
+      {
+        "id_beneficiaire": "BEN-0088",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Risque d'exploitation et abus (PEAS)",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 35.3
+      },
+      {
+        "id_beneficiaire": "BEN-0273",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Séparation familiale",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 34.9
+      },
+      {
+        "id_beneficiaire": "BEN-0005",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Risque d'exploitation et abus (PEAS)",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 34.8
+      },
+      {
+        "id_beneficiaire": "BEN-0248",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 34.8
+      },
+      {
+        "id_beneficiaire": "BEN-0054",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 34.6
+      },
+      {
+        "id_beneficiaire": "BEN-0026",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Absence de documentation civile",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 34.2
+      },
+      {
+        "id_beneficiaire": "BEN-0017",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Détresse psychosociale sévère",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 33.9
+      },
+      {
+        "id_beneficiaire": "BEN-0257",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Risque d'exploitation et abus (PEAS)",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 33.9
+      },
+      {
+        "id_beneficiaire": "BEN-0097",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 33.8
+      },
+      {
+        "id_beneficiaire": "BEN-0270",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Détresse psychosociale sévère",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 33.8
+      },
+      {
+        "id_beneficiaire": "BEN-0215",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Personne en situation de handicap",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 33.7
+      },
+      {
+        "id_beneficiaire": "BEN-0169",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 33.6
+      },
+      {
+        "id_beneficiaire": "BEN-0171",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Détresse psychosociale sévère",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 33.2
+      },
+      {
+        "id_beneficiaire": "BEN-0297",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Absence de documentation civile",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 32.9
+      },
+      {
+        "id_beneficiaire": "BEN-0220",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 32.8
+      },
+      {
+        "id_beneficiaire": "BEN-0222",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Détresse psychosociale sévère",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 32.8
+      },
+      {
+        "id_beneficiaire": "BEN-0135",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Risque d'exploitation et abus (PEAS)",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 32.5
+      },
+      {
+        "id_beneficiaire": "BEN-0154",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Séparation familiale",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 32.4
+      },
+      {
+        "id_beneficiaire": "BEN-0069",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 32.3
+      },
+      {
+        "id_beneficiaire": "BEN-0202",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Séparation familiale",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 32.1
+      },
+      {
+        "id_beneficiaire": "BEN-0235",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Survivant(e) de violence basée sur le genre (VBG)",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 32.0
+      },
+      {
+        "id_beneficiaire": "BEN-0150",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 31.4
+      },
+      {
+        "id_beneficiaire": "BEN-0044",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 31.3
+      },
+      {
+        "id_beneficiaire": "BEN-0087",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Survivant(e) de violence basée sur le genre (VBG)",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 31.3
+      },
+      {
+        "id_beneficiaire": "BEN-0043",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 31.2
+      },
+      {
+        "id_beneficiaire": "BEN-0139",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Survivant(e) de violence basée sur le genre (VBG)",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 30.9
+      },
+      {
+        "id_beneficiaire": "BEN-0057",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Absence de documentation civile",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 30.7
+      },
+      {
+        "id_beneficiaire": "BEN-0238",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Absence de documentation civile",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 30.7
+      },
+      {
+        "id_beneficiaire": "BEN-0004",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Personne en situation de handicap",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 30.4
+      },
+      {
+        "id_beneficiaire": "BEN-0122",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Absence de documentation civile",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 30.4
+      },
+      {
+        "id_beneficiaire": "BEN-0095",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Personne en situation de handicap",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 30.1
+      },
+      {
+        "id_beneficiaire": "BEN-0032",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 30.0
+      },
+      {
+        "id_beneficiaire": "BEN-0199",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Personne en situation de handicap",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 29.9
+      },
+      {
+        "id_beneficiaire": "BEN-0296",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Personne en situation de handicap",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 29.6
+      },
+      {
+        "id_beneficiaire": "BEN-0015",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 29.4
+      },
+      {
+        "id_beneficiaire": "BEN-0254",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 29.3
+      },
+      {
+        "id_beneficiaire": "BEN-0221",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Risque d'exploitation et abus (PEAS)",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 29.2
+      },
+      {
+        "id_beneficiaire": "BEN-0089",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Personne en situation de handicap",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 29.1
+      },
+      {
+        "id_beneficiaire": "BEN-0143",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Personne en situation de handicap",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 28.2
+      },
+      {
+        "id_beneficiaire": "BEN-0203",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 28.1
+      },
+      {
+        "id_beneficiaire": "BEN-0152",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 28.0
+      },
+      {
+        "id_beneficiaire": "BEN-0174",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 27.6
+      },
+      {
+        "id_beneficiaire": "BEN-0264",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 27.6
+      },
+      {
+        "id_beneficiaire": "BEN-0038",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Détresse psychosociale sévère",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 27.2
+      },
+      {
+        "id_beneficiaire": "BEN-0178",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Risque d'exploitation et abus (PEAS)",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 27.2
+      },
+      {
+        "id_beneficiaire": "BEN-0289",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Absence de documentation civile",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 27.0
+      },
+      {
+        "id_beneficiaire": "BEN-0179",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Séparation familiale",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 26.6
+      },
+      {
+        "id_beneficiaire": "BEN-0279",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Détresse psychosociale sévère",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 26.5
+      },
+      {
+        "id_beneficiaire": "BEN-0035",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 26.0
+      },
+      {
+        "id_beneficiaire": "BEN-0276",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Survivant(e) de violence basée sur le genre (VBG)",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 25.9
+      },
+      {
+        "id_beneficiaire": "BEN-0053",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Absence de documentation civile",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 25.8
+      },
+      {
+        "id_beneficiaire": "BEN-0183",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Détresse psychosociale sévère",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 25.8
+      },
+      {
+        "id_beneficiaire": "BEN-0177",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Personne en situation de handicap",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 25.7
+      },
+      {
+        "id_beneficiaire": "BEN-0105",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Personne en situation de handicap",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 25.2
+      },
+      {
+        "id_beneficiaire": "BEN-0118",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Risque d'exploitation et abus (PEAS)",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 25.0
+      },
+      {
+        "id_beneficiaire": "BEN-0293",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Séparation familiale",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 25.0
+      },
+      {
+        "id_beneficiaire": "BEN-0213",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Détresse psychosociale sévère",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 24.8
+      },
+      {
+        "id_beneficiaire": "BEN-0019",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Séparation familiale",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 24.7
+      },
+      {
+        "id_beneficiaire": "BEN-0113",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Absence de documentation civile",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 24.6
+      },
+      {
+        "id_beneficiaire": "BEN-0116",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 24.5
+      },
+      {
+        "id_beneficiaire": "BEN-0228",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 24.5
+      },
+      {
+        "id_beneficiaire": "BEN-0072",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Survivant(e) de violence basée sur le genre (VBG)",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 24.4
+      },
+      {
+        "id_beneficiaire": "BEN-0168",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Personne en situation de handicap",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 24.4
+      },
+      {
+        "id_beneficiaire": "BEN-0039",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Séparation familiale",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 24.3
+      },
+      {
+        "id_beneficiaire": "BEN-0231",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 24.3
+      },
+      {
+        "id_beneficiaire": "BEN-0153",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Personne en situation de handicap",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 24.0
+      },
+      {
+        "id_beneficiaire": "BEN-0219",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Absence de documentation civile",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 24.0
+      },
+      {
+        "id_beneficiaire": "BEN-0292",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Détresse psychosociale sévère",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 24.0
+      },
+      {
+        "id_beneficiaire": "BEN-0285",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 23.7
+      },
+      {
+        "id_beneficiaire": "BEN-0092",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Séparation familiale",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 23.5
+      },
+      {
+        "id_beneficiaire": "BEN-0233",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 23.4
+      },
+      {
+        "id_beneficiaire": "BEN-0052",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 23.3
+      },
+      {
+        "id_beneficiaire": "BEN-0063",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 23.2
+      },
+      {
+        "id_beneficiaire": "BEN-0187",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 23.2
+      },
+      {
+        "id_beneficiaire": "BEN-0207",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Risque d'exploitation et abus (PEAS)",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 23.1
+      },
+      {
+        "id_beneficiaire": "BEN-0258",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Personne en situation de handicap",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 23.1
+      },
+      {
+        "id_beneficiaire": "BEN-0079",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Survivant(e) de violence basée sur le genre (VBG)",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 22.8
+      },
+      {
+        "id_beneficiaire": "BEN-0216",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 22.4
+      },
+      {
+        "id_beneficiaire": "BEN-0047",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 22.2
+      },
+      {
+        "id_beneficiaire": "BEN-0093",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Risque d'exploitation et abus (PEAS)",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 22.0
+      },
+      {
+        "id_beneficiaire": "BEN-0176",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Séparation familiale",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 21.8
+      },
+      {
+        "id_beneficiaire": "BEN-0287",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 21.8
+      },
+      {
+        "id_beneficiaire": "BEN-0056",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Séparation familiale",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 21.6
+      },
+      {
+        "id_beneficiaire": "BEN-0236",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Risque d'exploitation et abus (PEAS)",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 21.4
+      },
+      {
+        "id_beneficiaire": "BEN-0164",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Absence de documentation civile",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 21.3
+      },
+      {
+        "id_beneficiaire": "BEN-0151",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Survivant(e) de violence basée sur le genre (VBG)",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 21.0
+      },
+      {
+        "id_beneficiaire": "BEN-0256",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Survivant(e) de violence basée sur le genre (VBG)",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 20.9
+      },
+      {
+        "id_beneficiaire": "BEN-0014",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 20.8
+      },
+      {
+        "id_beneficiaire": "BEN-0114",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Personne en situation de handicap",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 20.8
+      },
+      {
+        "id_beneficiaire": "BEN-0200",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 20.5
+      },
+      {
+        "id_beneficiaire": "BEN-0227",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 20.0
+      },
+      {
+        "id_beneficiaire": "BEN-0232",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Absence de documentation civile",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 20.0
+      },
+      {
+        "id_beneficiaire": "BEN-0291",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Personne en situation de handicap",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 20.0
+      },
+      {
+        "id_beneficiaire": "BEN-0195",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Absence de documentation civile",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 19.9
+      },
+      {
+        "id_beneficiaire": "BEN-0161",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Détresse psychosociale sévère",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 19.8
+      },
+      {
+        "id_beneficiaire": "BEN-0071",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 19.7
+      },
+      {
+        "id_beneficiaire": "BEN-0189",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Détresse psychosociale sévère",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 19.6
+      },
+      {
+        "id_beneficiaire": "BEN-0206",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Personne en situation de handicap",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 19.3
+      },
+      {
+        "id_beneficiaire": "BEN-0245",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 19.2
+      },
+      {
+        "id_beneficiaire": "BEN-0104",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 19.1
+      },
+      {
+        "id_beneficiaire": "BEN-0252",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Absence de documentation civile",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 18.9
+      },
+      {
+        "id_beneficiaire": "BEN-0090",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Détresse psychosociale sévère",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 18.7
+      },
+      {
+        "id_beneficiaire": "BEN-0062",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 18.6
+      },
+      {
+        "id_beneficiaire": "BEN-0074",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Séparation familiale",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 18.5
+      },
+      {
+        "id_beneficiaire": "BEN-0284",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+        "statut": "Clôturé",
+        "duree_prise_en_charge_mois": 18.4
+      },
+      {
+        "id_beneficiaire": "BEN-0110",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Séparation familiale",
+        "statut": "Actif",
+        "duree_prise_en_charge_mois": 18.2
+      }
+    ]
+  },
+  "Q6": {
+    "question": "Classez les zones d'intervention par score de vulnerabilite moyen trimestriel.",
+    "data": [
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "trimestre": "2022-T1",
+        "score_vulnerabilite_moyen": 84.0
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "trimestre": "2022-T1",
+        "score_vulnerabilite_moyen": 79.5
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "trimestre": "2022-T1",
+        "score_vulnerabilite_moyen": 69.0
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "trimestre": "2022-T1",
+        "score_vulnerabilite_moyen": 66.8
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "trimestre": "2022-T1",
+        "score_vulnerabilite_moyen": 65.3
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "trimestre": "2022-T2",
+        "score_vulnerabilite_moyen": 77.3
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "trimestre": "2022-T2",
+        "score_vulnerabilite_moyen": 73.7
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "trimestre": "2022-T2",
+        "score_vulnerabilite_moyen": 72.4
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "trimestre": "2022-T2",
+        "score_vulnerabilite_moyen": 65.9
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "trimestre": "2022-T2",
+        "score_vulnerabilite_moyen": 64.4
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "trimestre": "2022-T3",
+        "score_vulnerabilite_moyen": 80.7
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "trimestre": "2022-T3",
+        "score_vulnerabilite_moyen": 68.0
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "trimestre": "2022-T3",
+        "score_vulnerabilite_moyen": 67.8
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "trimestre": "2022-T3",
+        "score_vulnerabilite_moyen": 65.9
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "trimestre": "2022-T3",
+        "score_vulnerabilite_moyen": 64.0
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "trimestre": "2022-T4",
+        "score_vulnerabilite_moyen": 72.0
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "trimestre": "2022-T4",
+        "score_vulnerabilite_moyen": 65.5
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "trimestre": "2022-T4",
+        "score_vulnerabilite_moyen": 65.3
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "trimestre": "2022-T4",
+        "score_vulnerabilite_moyen": 63.7
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "trimestre": "2022-T4",
+        "score_vulnerabilite_moyen": 63.0
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "trimestre": "2023-T1",
+        "score_vulnerabilite_moyen": 72.2
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "trimestre": "2023-T1",
+        "score_vulnerabilite_moyen": 63.9
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "trimestre": "2023-T1",
+        "score_vulnerabilite_moyen": 63.5
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "trimestre": "2023-T1",
+        "score_vulnerabilite_moyen": 60.8
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "trimestre": "2023-T1",
+        "score_vulnerabilite_moyen": 59.6
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "trimestre": "2023-T2",
+        "score_vulnerabilite_moyen": 67.7
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "trimestre": "2023-T2",
+        "score_vulnerabilite_moyen": 63.5
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "trimestre": "2023-T2",
+        "score_vulnerabilite_moyen": 61.5
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "trimestre": "2023-T2",
+        "score_vulnerabilite_moyen": 60.2
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "trimestre": "2023-T2",
+        "score_vulnerabilite_moyen": 57.9
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "trimestre": "2023-T3",
+        "score_vulnerabilite_moyen": 67.9
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "trimestre": "2023-T3",
+        "score_vulnerabilite_moyen": 58.7
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "trimestre": "2023-T3",
+        "score_vulnerabilite_moyen": 58.0
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "trimestre": "2023-T3",
+        "score_vulnerabilite_moyen": 57.5
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "trimestre": "2023-T3",
+        "score_vulnerabilite_moyen": 56.1
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "trimestre": "2023-T4",
+        "score_vulnerabilite_moyen": 60.9
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "trimestre": "2023-T4",
+        "score_vulnerabilite_moyen": 59.0
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "trimestre": "2023-T4",
+        "score_vulnerabilite_moyen": 53.6
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "trimestre": "2023-T4",
+        "score_vulnerabilite_moyen": 53.1
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "trimestre": "2023-T4",
+        "score_vulnerabilite_moyen": 52.2
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "trimestre": "2024-T1",
+        "score_vulnerabilite_moyen": 58.1
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "trimestre": "2024-T1",
+        "score_vulnerabilite_moyen": 56.7
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "trimestre": "2024-T1",
+        "score_vulnerabilite_moyen": 53.1
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "trimestre": "2024-T1",
+        "score_vulnerabilite_moyen": 50.4
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "trimestre": "2024-T1",
+        "score_vulnerabilite_moyen": 43.5
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "trimestre": "2024-T2",
+        "score_vulnerabilite_moyen": 57.3
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "trimestre": "2024-T2",
+        "score_vulnerabilite_moyen": 56.4
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "trimestre": "2024-T2",
+        "score_vulnerabilite_moyen": 50.6
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "trimestre": "2024-T2",
+        "score_vulnerabilite_moyen": 48.0
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "trimestre": "2024-T2",
+        "score_vulnerabilite_moyen": 41.4
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "trimestre": "2024-T3",
+        "score_vulnerabilite_moyen": 58.5
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "trimestre": "2024-T3",
+        "score_vulnerabilite_moyen": 55.4
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "trimestre": "2024-T3",
+        "score_vulnerabilite_moyen": 52.2
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "trimestre": "2024-T3",
+        "score_vulnerabilite_moyen": 50.0
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "trimestre": "2024-T3",
+        "score_vulnerabilite_moyen": 43.3
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "trimestre": "2024-T4",
+        "score_vulnerabilite_moyen": 56.1
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "trimestre": "2024-T4",
+        "score_vulnerabilite_moyen": 52.6
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "trimestre": "2024-T4",
+        "score_vulnerabilite_moyen": 52.1
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "trimestre": "2024-T4",
+        "score_vulnerabilite_moyen": 50.8
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "trimestre": "2024-T4",
+        "score_vulnerabilite_moyen": 39.6
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "trimestre": "2025-T1",
+        "score_vulnerabilite_moyen": 53.3
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "trimestre": "2025-T1",
+        "score_vulnerabilite_moyen": 53.0
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "trimestre": "2025-T1",
+        "score_vulnerabilite_moyen": 50.8
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "trimestre": "2025-T1",
+        "score_vulnerabilite_moyen": 48.0
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "trimestre": "2025-T1",
+        "score_vulnerabilite_moyen": 39.3
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "trimestre": "2025-T2",
+        "score_vulnerabilite_moyen": 53.3
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "trimestre": "2025-T2",
+        "score_vulnerabilite_moyen": 50.9
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "trimestre": "2025-T2",
+        "score_vulnerabilite_moyen": 50.1
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "trimestre": "2025-T2",
+        "score_vulnerabilite_moyen": 42.4
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "trimestre": "2025-T2",
+        "score_vulnerabilite_moyen": 41.8
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "trimestre": "2025-T3",
+        "score_vulnerabilite_moyen": 53.9
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "trimestre": "2025-T3",
+        "score_vulnerabilite_moyen": 51.9
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "trimestre": "2025-T3",
+        "score_vulnerabilite_moyen": 49.3
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "trimestre": "2025-T3",
+        "score_vulnerabilite_moyen": 45.7
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "trimestre": "2025-T3",
+        "score_vulnerabilite_moyen": 43.4
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "trimestre": "2025-T4",
+        "score_vulnerabilite_moyen": 51.2
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "trimestre": "2025-T4",
+        "score_vulnerabilite_moyen": 48.4
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "trimestre": "2025-T4",
+        "score_vulnerabilite_moyen": 48.3
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "trimestre": "2025-T4",
+        "score_vulnerabilite_moyen": 44.5
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "trimestre": "2025-T4",
+        "score_vulnerabilite_moyen": 44.4
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "trimestre": "2026-T1",
+        "score_vulnerabilite_moyen": 51.7
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "trimestre": "2026-T1",
+        "score_vulnerabilite_moyen": 48.7
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "trimestre": "2026-T1",
+        "score_vulnerabilite_moyen": 46.1
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "trimestre": "2026-T1",
+        "score_vulnerabilite_moyen": 45.0
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "trimestre": "2026-T1",
+        "score_vulnerabilite_moyen": 42.3
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "trimestre": "2026-T2",
+        "score_vulnerabilite_moyen": 48.4
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "trimestre": "2026-T2",
+        "score_vulnerabilite_moyen": 42.5
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "trimestre": "2026-T2",
+        "score_vulnerabilite_moyen": 42.3
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "trimestre": "2026-T2",
+        "score_vulnerabilite_moyen": 39.8
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "trimestre": "2026-T2",
+        "score_vulnerabilite_moyen": 31.7
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "trimestre": "2026-T3",
+        "score_vulnerabilite_moyen": 45.0
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "trimestre": "2026-T3",
+        "score_vulnerabilite_moyen": 40.6
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "trimestre": "2026-T3",
+        "score_vulnerabilite_moyen": 39.7
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "trimestre": "2026-T3",
+        "score_vulnerabilite_moyen": 37.5
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "trimestre": "2026-T3",
+        "score_vulnerabilite_moyen": 29.0
+      }
+    ]
+  },
+  "Q6b": {
+    "question": "Classement global des zones par score de vulnerabilite moyen (tous trimestres confondus)",
+    "data": [
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "score_vulnerabilite_moyen_global": 54.8,
+        "nb_evaluations": 364
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "score_vulnerabilite_moyen_global": 54.1,
+        "nb_evaluations": 367
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "score_vulnerabilite_moyen_global": 53.4,
+        "nb_evaluations": 297
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "score_vulnerabilite_moyen_global": 50.5,
+        "nb_evaluations": 477
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "score_vulnerabilite_moyen_global": 47.1,
+        "nb_evaluations": 538
+      }
+    ]
+  },
+  "Q7": {
+    "question": "Identifiez les 10 beneficiaires ayant montre la meilleure progression (baisse du score de vulnerabilite) sur les 3 derniers trimestres.",
+    "data": [
+      {
+        "id_beneficiaire": "BEN-0212",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+        "score_debut": 67,
+        "score_fin": 34,
+        "baisse_score": 33
+      },
+      {
+        "id_beneficiaire": "BEN-0281",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+        "score_debut": 87,
+        "score_fin": 56,
+        "baisse_score": 31
+      },
+      {
+        "id_beneficiaire": "BEN-0186",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "score_debut": 58,
+        "score_fin": 35,
+        "baisse_score": 23
+      },
+      {
+        "id_beneficiaire": "BEN-0110",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Séparation familiale",
+        "score_debut": 77,
+        "score_fin": 55,
+        "baisse_score": 22
+      },
+      {
+        "id_beneficiaire": "BEN-0289",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Absence de documentation civile",
+        "score_debut": 32,
+        "score_fin": 10,
+        "baisse_score": 22
+      },
+      {
+        "id_beneficiaire": "BEN-0122",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Absence de documentation civile",
+        "score_debut": 23,
+        "score_fin": 7,
+        "baisse_score": 16
+      },
+      {
+        "id_beneficiaire": "BEN-0194",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Séparation familiale",
+        "score_debut": 92,
+        "score_fin": 77,
+        "baisse_score": 15
+      },
+      {
+        "id_beneficiaire": "BEN-0178",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Risque d'exploitation et abus (PEAS)",
+        "score_debut": 28,
+        "score_fin": 14,
+        "baisse_score": 14
+      },
+      {
+        "id_beneficiaire": "BEN-0268",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+        "score_debut": 77,
+        "score_fin": 63,
+        "baisse_score": 14
+      },
+      {
+        "id_beneficiaire": "BEN-0231",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+        "score_debut": 41,
+        "score_fin": 28,
+        "baisse_score": 13
+      }
+    ]
+  },
+  "Q8": {
+    "question": "Identifiez les beneficiaires dont la vulnerabilite s'aggrave le plus, et leur zone d'intervention.",
+    "data": [
+      {
+        "id_beneficiaire": "BEN-0072",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Survivant(e) de violence basée sur le genre (VBG)",
+        "score_debut": 39,
+        "score_fin": 53,
+        "hausse_score": 14
+      },
+      {
+        "id_beneficiaire": "BEN-0076",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Personne en situation de handicap",
+        "score_debut": 23,
+        "score_fin": 34,
+        "hausse_score": 11
+      },
+      {
+        "id_beneficiaire": "BEN-0038",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Détresse psychosociale sévère",
+        "score_debut": 5,
+        "score_fin": 13,
+        "hausse_score": 8
+      },
+      {
+        "id_beneficiaire": "BEN-0100",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Survivant(e) de violence basée sur le genre (VBG)",
+        "score_debut": 50,
+        "score_fin": 56,
+        "hausse_score": 6
+      },
+      {
+        "id_beneficiaire": "BEN-0162",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Personne en situation de handicap",
+        "score_debut": 5,
+        "score_fin": 10,
+        "hausse_score": 5
+      },
+      {
+        "id_beneficiaire": "BEN-0004",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Personne en situation de handicap",
+        "score_debut": 32,
+        "score_fin": 35,
+        "hausse_score": 3
+      },
+      {
+        "id_beneficiaire": "BEN-0133",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Personne en situation de handicap",
+        "score_debut": 74,
+        "score_fin": 77,
+        "hausse_score": 3
+      },
+      {
+        "id_beneficiaire": "BEN-0167",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "score_debut": 55,
+        "score_fin": 58,
+        "hausse_score": 3
+      },
+      {
+        "id_beneficiaire": "BEN-0249",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Absence de documentation civile",
+        "score_debut": 56,
+        "score_fin": 57,
+        "hausse_score": 1
+      },
+      {
+        "id_beneficiaire": "BEN-0274",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Survivant(e) de violence basée sur le genre (VBG)",
+        "score_debut": 76,
+        "score_fin": 77,
+        "hausse_score": 1
+      }
+    ]
+  },
+  "Q9": {
+    "question": "Calculez le taux de sortie reussie (volontaire) moyen par cohorte d'enregistrement.",
+    "data": [
+      {
+        "cohorte_enregistrement": "2022-T1",
+        "total_beneficiaires": 14,
+        "sorties_volontaires": 11,
+        "taux_sortie_volontaire_pct": 78.6
+      },
+      {
+        "cohorte_enregistrement": "2022-T2",
+        "total_beneficiaires": 20,
+        "sorties_volontaires": 9,
+        "taux_sortie_volontaire_pct": 45.0
+      },
+      {
+        "cohorte_enregistrement": "2022-T3",
+        "total_beneficiaires": 16,
+        "sorties_volontaires": 9,
+        "taux_sortie_volontaire_pct": 56.3
+      },
+      {
+        "cohorte_enregistrement": "2022-T4",
+        "total_beneficiaires": 14,
+        "sorties_volontaires": 6,
+        "taux_sortie_volontaire_pct": 42.9
+      },
+      {
+        "cohorte_enregistrement": "2023-T1",
+        "total_beneficiaires": 12,
+        "sorties_volontaires": 3,
+        "taux_sortie_volontaire_pct": 25.0
+      },
+      {
+        "cohorte_enregistrement": "2023-T2",
+        "total_beneficiaires": 16,
+        "sorties_volontaires": 7,
+        "taux_sortie_volontaire_pct": 43.8
+      },
+      {
+        "cohorte_enregistrement": "2023-T3",
+        "total_beneficiaires": 20,
+        "sorties_volontaires": 9,
+        "taux_sortie_volontaire_pct": 45.0
+      },
+      {
+        "cohorte_enregistrement": "2023-T4",
+        "total_beneficiaires": 14,
+        "sorties_volontaires": 2,
+        "taux_sortie_volontaire_pct": 14.3
+      },
+      {
+        "cohorte_enregistrement": "2024-T1",
+        "total_beneficiaires": 15,
+        "sorties_volontaires": 7,
+        "taux_sortie_volontaire_pct": 46.7
+      },
+      {
+        "cohorte_enregistrement": "2024-T2",
+        "total_beneficiaires": 26,
+        "sorties_volontaires": 10,
+        "taux_sortie_volontaire_pct": 38.5
+      },
+      {
+        "cohorte_enregistrement": "2024-T3",
+        "total_beneficiaires": 31,
+        "sorties_volontaires": 13,
+        "taux_sortie_volontaire_pct": 41.9
+      },
+      {
+        "cohorte_enregistrement": "2024-T4",
+        "total_beneficiaires": 20,
+        "sorties_volontaires": 4,
+        "taux_sortie_volontaire_pct": 20.0
+      },
+      {
+        "cohorte_enregistrement": "2025-T1",
+        "total_beneficiaires": 20,
+        "sorties_volontaires": 5,
+        "taux_sortie_volontaire_pct": 25.0
+      },
+      {
+        "cohorte_enregistrement": "2025-T2",
+        "total_beneficiaires": 13,
+        "sorties_volontaires": 3,
+        "taux_sortie_volontaire_pct": 23.1
+      },
+      {
+        "cohorte_enregistrement": "2025-T3",
+        "total_beneficiaires": 17,
+        "sorties_volontaires": 3,
+        "taux_sortie_volontaire_pct": 17.6
+      },
+      {
+        "cohorte_enregistrement": "2025-T4",
+        "total_beneficiaires": 18,
+        "sorties_volontaires": 2,
+        "taux_sortie_volontaire_pct": 11.1
+      },
+      {
+        "cohorte_enregistrement": "2026-T1",
+        "total_beneficiaires": 14,
+        "sorties_volontaires": 0,
+        "taux_sortie_volontaire_pct": 0.0
+      }
+    ]
+  },
+  "Q10": {
+    "question": "Quelles zones enregistrent le plus de nouveaux cas ? (12 derniers mois)",
+    "data": [
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "nouveaux_cas_12_mois": 15
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "nouveaux_cas_12_mois": 12
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "nouveaux_cas_12_mois": 12
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "nouveaux_cas_12_mois": 5
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "nouveaux_cas_12_mois": 2
+      }
+    ]
+  },
+  "Q11": {
+    "question": "Quelle proportion des sorties est volontaire (reussie) vs involontaire (abandon/exclusion) ?",
+    "data": [
+      {
+        "type_sortie": "Volontaire",
+        "nb_sorties": 103,
+        "proportion_pct": 54.5
+      },
+      {
+        "type_sortie": "Involontaire",
+        "nb_sorties": 86,
+        "proportion_pct": 45.5
+      }
+    ]
+  },
+  "Q11b": {
+    "question": "Detail des raisons de sortie par type",
+    "data": [
+      {
+        "type_sortie": "Involontaire",
+        "raison_sortie": "Fin de l'assistance (critères d'éligibilité non remplis)",
+        "nb": 29
+      },
+      {
+        "type_sortie": "Involontaire",
+        "raison_sortie": "Abandon du suivi / perte de contact",
+        "nb": 21
+      },
+      {
+        "type_sortie": "Involontaire",
+        "raison_sortie": "Transfert vers un autre partenaire humanitaire",
+        "nb": 19
+      },
+      {
+        "type_sortie": "Involontaire",
+        "raison_sortie": "Décès du bénéficiaire",
+        "nb": 17
+      },
+      {
+        "type_sortie": "Volontaire",
+        "raison_sortie": "Réunification familiale réalisée",
+        "nb": 34
+      },
+      {
+        "type_sortie": "Volontaire",
+        "raison_sortie": "Réinstallation réussie dans un pays tiers",
+        "nb": 26
+      },
+      {
+        "type_sortie": "Volontaire",
+        "raison_sortie": "Retour volontaire dans la zone d'origine",
+        "nb": 24
+      },
+      {
+        "type_sortie": "Volontaire",
+        "raison_sortie": "Autonomisation atteinte / cas résolu positivement",
+        "nb": 19
+      }
+    ]
+  },
+  "Q12": {
+    "question": "Quelle est la distribution des categories de vulnerabilite selon la duree de prise en charge ?",
+    "data": [
+      {
+        "categorie_vulnerabilite": "Séparation familiale",
+        "nb_beneficiaires": 26,
+        "duree_moyenne_mois": 21.8,
+        "duree_min_mois": 2.5,
+        "duree_max_mois": 42.4
+      },
+      {
+        "categorie_vulnerabilite": "Personne en situation de handicap",
+        "nb_beneficiaires": 32,
+        "duree_moyenne_mois": 21.6,
+        "duree_min_mois": 4.1,
+        "duree_max_mois": 51.4
+      },
+      {
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "nb_beneficiaires": 51,
+        "duree_moyenne_mois": 20.8,
+        "duree_min_mois": 3.3,
+        "duree_max_mois": 54.3
+      },
+      {
+        "categorie_vulnerabilite": "Risque d'exploitation et abus (PEAS)",
+        "nb_beneficiaires": 35,
+        "duree_moyenne_mois": 19.1,
+        "duree_min_mois": 5.3,
+        "duree_max_mois": 40.3
+      },
+      {
+        "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+        "nb_beneficiaires": 31,
+        "duree_moyenne_mois": 18.7,
+        "duree_min_mois": 3.7,
+        "duree_max_mois": 48.0
+      },
+      {
+        "categorie_vulnerabilite": "Survivant(e) de violence basée sur le genre (VBG)",
+        "nb_beneficiaires": 26,
+        "duree_moyenne_mois": 18.6,
+        "duree_min_mois": 3.0,
+        "duree_max_mois": 50.7
+      },
+      {
+        "categorie_vulnerabilite": "Détresse psychosociale sévère",
+        "nb_beneficiaires": 37,
+        "duree_moyenne_mois": 16.8,
+        "duree_min_mois": 2.3,
+        "duree_max_mois": 49.1
+      },
+      {
+        "categorie_vulnerabilite": "Absence de documentation civile",
+        "nb_beneficiaires": 31,
+        "duree_moyenne_mois": 16.6,
+        "duree_min_mois": 3.7,
+        "duree_max_mois": 34.2
+      },
+      {
+        "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+        "nb_beneficiaires": 31,
+        "duree_moyenne_mois": 15.4,
+        "duree_min_mois": 2.0,
+        "duree_max_mois": 48.1
+      }
+    ]
+  },
+  "Q13": {
+    "question": "Quels beneficiaires actifs n'ont pas encore recu de suivi trimestriel au cours du dernier trimestre (alerte de conformite de suivi) ?",
+    "data": []
+  },
+  "Q13b": {
+    "question": "Alerte complementaire : beneficiaires actifs pas encore evalues sur le trimestre en cours (2026-T3, encore incomplet a la date de reference)",
+    "data": [
+      {
+        "id_beneficiaire": "BEN-0013",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "categorie_risque": "Eleve"
+      },
+      {
+        "id_beneficiaire": "BEN-0020",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Survivant(e) de violence basée sur le genre (VBG)",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0063",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0084",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Risque d'exploitation et abus (PEAS)",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0115",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+        "categorie_risque": "Eleve"
+      },
+      {
+        "id_beneficiaire": "BEN-0124",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "categorie_risque": "Eleve"
+      },
+      {
+        "id_beneficiaire": "BEN-0170",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Risque d'exploitation et abus (PEAS)",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0187",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0189",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Détresse psychosociale sévère",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0218",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0224",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0225",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+        "categorie_risque": "Eleve"
+      },
+      {
+        "id_beneficiaire": "BEN-0233",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0234",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0244",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+        "categorie_risque": "Eleve"
+      },
+      {
+        "id_beneficiaire": "BEN-0252",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Absence de documentation civile",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0255",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0269",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Risque d'exploitation et abus (PEAS)",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0279",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Détresse psychosociale sévère",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0293",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Séparation familiale",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0297",
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "categorie_vulnerabilite": "Absence de documentation civile",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0015",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0021",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Détresse psychosociale sévère",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0035",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0049",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "categorie_risque": "Eleve"
+      },
+      {
+        "id_beneficiaire": "BEN-0066",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Risque d'exploitation et abus (PEAS)",
+        "categorie_risque": "Eleve"
+      },
+      {
+        "id_beneficiaire": "BEN-0086",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Détresse psychosociale sévère",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0148",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0198",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "categorie_risque": "Eleve"
+      },
+      {
+        "id_beneficiaire": "BEN-0202",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Séparation familiale",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0208",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "categorie_risque": "Eleve"
+      },
+      {
+        "id_beneficiaire": "BEN-0213",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Détresse psychosociale sévère",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0222",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Détresse psychosociale sévère",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0262",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "categorie_risque": "Eleve"
+      },
+      {
+        "id_beneficiaire": "BEN-0285",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0287",
+        "zone_intervention": "Zone B - Zone urbaine",
+        "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0002",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Survivant(e) de violence basée sur le genre (VBG)",
+        "categorie_risque": "Eleve"
+      },
+      {
+        "id_beneficiaire": "BEN-0005",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Risque d'exploitation et abus (PEAS)",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0008",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Risque d'exploitation et abus (PEAS)",
+        "categorie_risque": "Eleve"
+      },
+      {
+        "id_beneficiaire": "BEN-0014",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0028",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Survivant(e) de violence basée sur le genre (VBG)",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0036",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Survivant(e) de violence basée sur le genre (VBG)",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0052",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0059",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0068",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Risque d'exploitation et abus (PEAS)",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0080",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Détresse psychosociale sévère",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0092",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Séparation familiale",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0144",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0174",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0199",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Personne en situation de handicap",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0203",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0216",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0219",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Absence de documentation civile",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0256",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Survivant(e) de violence basée sur le genre (VBG)",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0260",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Risque d'exploitation et abus (PEAS)",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0261",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0275",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0300",
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "categorie_vulnerabilite": "Survivant(e) de violence basée sur le genre (VBG)",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0006",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Détresse psychosociale sévère",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0053",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Absence de documentation civile",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0093",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Risque d'exploitation et abus (PEAS)",
+        "categorie_risque": "Eleve"
+      },
+      {
+        "id_beneficiaire": "BEN-0149",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0154",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Séparation familiale",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0158",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Détresse psychosociale sévère",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0185",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0206",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Personne en situation de handicap",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0242",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Absence de documentation civile",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0253",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0273",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Séparation familiale",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0294",
+        "zone_intervention": "Zone D - Zone rurale",
+        "categorie_vulnerabilite": "Enfant séparé ou non accompagné",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0003",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Personne en situation de handicap",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0018",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Absence de documentation civile",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0031",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Séparation familiale",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0042",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0045",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0046",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Absence de documentation civile",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0065",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Absence de documentation civile",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0071",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0141",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Ménage dirigé par une femme",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0150",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0161",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Détresse psychosociale sévère",
+        "categorie_risque": "Moyen"
+      },
+      {
+        "id_beneficiaire": "BEN-0210",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Personne âgée à besoins spécifiques",
+        "categorie_risque": "Eleve"
+      },
+      {
+        "id_beneficiaire": "BEN-0239",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Risque d'exploitation et abus (PEAS)",
+        "categorie_risque": "Faible"
+      },
+      {
+        "id_beneficiaire": "BEN-0271",
+        "zone_intervention": "Zone E - Zone frontalière",
+        "categorie_vulnerabilite": "Séparation familiale",
+        "categorie_risque": "Eleve"
+      }
+    ]
+  },
+  "Q14": {
+    "question": "Segmentez les beneficiaires par niveau de risque : faible / moyen / eleve.",
+    "data": [
+      {
+        "categorie_risque": "Eleve",
+        "nb_beneficiaires": 61,
+        "proportion_pct": 20.3,
+        "dont_actifs": 18
+      },
+      {
+        "categorie_risque": "Moyen",
+        "nb_beneficiaires": 114,
+        "proportion_pct": 38.0,
+        "dont_actifs": 39
+      },
+      {
+        "categorie_risque": "Faible",
+        "nb_beneficiaires": 125,
+        "proportion_pct": 41.7,
+        "dont_actifs": 54
+      }
+    ]
+  },
+  "Q15": {
+    "question": "Tableau recapitulatif des indicateurs MEAL (KPI) par zone d'intervention et par cohorte d'enregistrement.",
+    "data": [
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "cohorte_enregistrement": "2022-T1",
+        "nb_beneficiaires": 4,
+        "nb_actifs": 0,
+        "nb_clotures": 4,
+        "score_vulnerabilite_moyen": 32.8,
+        "duree_moyenne_mois": 24.9,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "cohorte_enregistrement": "2022-T2",
+        "nb_beneficiaires": 9,
+        "nb_actifs": 2,
+        "nb_clotures": 7,
+        "score_vulnerabilite_moyen": 37.0,
+        "duree_moyenne_mois": 31.2,
+        "assistance_moyenne_usd": 9.0
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "cohorte_enregistrement": "2022-T3",
+        "nb_beneficiaires": 4,
+        "nb_actifs": 0,
+        "nb_clotures": 4,
+        "score_vulnerabilite_moyen": 45.5,
+        "duree_moyenne_mois": 28.9,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "cohorte_enregistrement": "2022-T4",
+        "nb_beneficiaires": 3,
+        "nb_actifs": 1,
+        "nb_clotures": 2,
+        "score_vulnerabilite_moyen": 21.0,
+        "duree_moyenne_mois": 33.6,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "cohorte_enregistrement": "2023-T1",
+        "nb_beneficiaires": 1,
+        "nb_actifs": 0,
+        "nb_clotures": 1,
+        "score_vulnerabilite_moyen": 22.0,
+        "duree_moyenne_mois": 40.3,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "cohorte_enregistrement": "2023-T2",
+        "nb_beneficiaires": 5,
+        "nb_actifs": 0,
+        "nb_clotures": 5,
+        "score_vulnerabilite_moyen": 54.6,
+        "duree_moyenne_mois": 16.1,
+        "assistance_moyenne_usd": 21.0
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "cohorte_enregistrement": "2023-T3",
+        "nb_beneficiaires": 1,
+        "nb_actifs": 0,
+        "nb_clotures": 1,
+        "score_vulnerabilite_moyen": 72.0,
+        "duree_moyenne_mois": 6.2,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "cohorte_enregistrement": "2023-T4",
+        "nb_beneficiaires": 3,
+        "nb_actifs": 1,
+        "nb_clotures": 2,
+        "score_vulnerabilite_moyen": 27.3,
+        "duree_moyenne_mois": 26.3,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "cohorte_enregistrement": "2024-T1",
+        "nb_beneficiaires": 2,
+        "nb_actifs": 1,
+        "nb_clotures": 1,
+        "score_vulnerabilite_moyen": 43.5,
+        "duree_moyenne_mois": 17.9,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "cohorte_enregistrement": "2024-T2",
+        "nb_beneficiaires": 4,
+        "nb_actifs": 2,
+        "nb_clotures": 2,
+        "score_vulnerabilite_moyen": 35.0,
+        "duree_moyenne_mois": 21.1,
+        "assistance_moyenne_usd": 9.0
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "cohorte_enregistrement": "2024-T3",
+        "nb_beneficiaires": 6,
+        "nb_actifs": 3,
+        "nb_clotures": 3,
+        "score_vulnerabilite_moyen": 32.8,
+        "duree_moyenne_mois": 16.3,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "cohorte_enregistrement": "2024-T4",
+        "nb_beneficiaires": 8,
+        "nb_actifs": 2,
+        "nb_clotures": 6,
+        "score_vulnerabilite_moyen": 50.1,
+        "duree_moyenne_mois": 12.1,
+        "assistance_moyenne_usd": 14.0
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "cohorte_enregistrement": "2025-T1",
+        "nb_beneficiaires": 4,
+        "nb_actifs": 2,
+        "nb_clotures": 2,
+        "score_vulnerabilite_moyen": 52.8,
+        "duree_moyenne_mois": 14.9,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "cohorte_enregistrement": "2025-T2",
+        "nb_beneficiaires": 1,
+        "nb_actifs": 1,
+        "nb_clotures": 0,
+        "score_vulnerabilite_moyen": 23.0,
+        "duree_moyenne_mois": 12.8,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "cohorte_enregistrement": "2025-T3",
+        "nb_beneficiaires": 6,
+        "nb_actifs": 5,
+        "nb_clotures": 1,
+        "score_vulnerabilite_moyen": 61.0,
+        "duree_moyenne_mois": 11.1,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "cohorte_enregistrement": "2025-T4",
+        "nb_beneficiaires": 4,
+        "nb_actifs": 3,
+        "nb_clotures": 1,
+        "score_vulnerabilite_moyen": 56.5,
+        "duree_moyenne_mois": 7.5,
+        "assistance_moyenne_usd": 28.0
+      },
+      {
+        "zone_intervention": "Zone A - Site de déplacés (PDI)",
+        "cohorte_enregistrement": "2026-T1",
+        "nb_beneficiaires": 6,
+        "nb_actifs": 6,
+        "nb_clotures": 0,
+        "score_vulnerabilite_moyen": 70.5,
+        "duree_moyenne_mois": 5.0,
+        "assistance_moyenne_usd": 18.0
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "cohorte_enregistrement": "2022-T1",
+        "nb_beneficiaires": 2,
+        "nb_actifs": 0,
+        "nb_clotures": 2,
+        "score_vulnerabilite_moyen": 39.5,
+        "duree_moyenne_mois": 17.4,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "cohorte_enregistrement": "2022-T2",
+        "nb_beneficiaires": 1,
+        "nb_actifs": 0,
+        "nb_clotures": 1,
+        "score_vulnerabilite_moyen": 25.0,
+        "duree_moyenne_mois": 39.6,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "cohorte_enregistrement": "2022-T4",
+        "nb_beneficiaires": 6,
+        "nb_actifs": 0,
+        "nb_clotures": 6,
+        "score_vulnerabilite_moyen": 13.3,
+        "duree_moyenne_mois": 29.8,
+        "assistance_moyenne_usd": 14.0
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "cohorte_enregistrement": "2023-T1",
+        "nb_beneficiaires": 2,
+        "nb_actifs": 0,
+        "nb_clotures": 2,
+        "score_vulnerabilite_moyen": 54.5,
+        "duree_moyenne_mois": 23.0,
+        "assistance_moyenne_usd": 24.0
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "cohorte_enregistrement": "2023-T2",
+        "nb_beneficiaires": 1,
+        "nb_actifs": 0,
+        "nb_clotures": 1,
+        "score_vulnerabilite_moyen": 78.0,
+        "duree_moyenne_mois": 10.8,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "cohorte_enregistrement": "2023-T4",
+        "nb_beneficiaires": 3,
+        "nb_actifs": 2,
+        "nb_clotures": 1,
+        "score_vulnerabilite_moyen": 31.3,
+        "duree_moyenne_mois": 29.6,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "cohorte_enregistrement": "2024-T1",
+        "nb_beneficiaires": 3,
+        "nb_actifs": 2,
+        "nb_clotures": 1,
+        "score_vulnerabilite_moyen": 45.3,
+        "duree_moyenne_mois": 28.3,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "cohorte_enregistrement": "2024-T2",
+        "nb_beneficiaires": 4,
+        "nb_actifs": 2,
+        "nb_clotures": 2,
+        "score_vulnerabilite_moyen": 37.5,
+        "duree_moyenne_mois": 19.3,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "cohorte_enregistrement": "2024-T3",
+        "nb_beneficiaires": 7,
+        "nb_actifs": 2,
+        "nb_clotures": 5,
+        "score_vulnerabilite_moyen": 38.4,
+        "duree_moyenne_mois": 14.1,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "cohorte_enregistrement": "2024-T4",
+        "nb_beneficiaires": 1,
+        "nb_actifs": 0,
+        "nb_clotures": 1,
+        "score_vulnerabilite_moyen": 63.0,
+        "duree_moyenne_mois": 4.1,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "cohorte_enregistrement": "2025-T1",
+        "nb_beneficiaires": 7,
+        "nb_actifs": 5,
+        "nb_clotures": 2,
+        "score_vulnerabilite_moyen": 57.6,
+        "duree_moyenne_mois": 14.4,
+        "assistance_moyenne_usd": 11.0
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "cohorte_enregistrement": "2025-T2",
+        "nb_beneficiaires": 2,
+        "nb_actifs": 1,
+        "nb_clotures": 1,
+        "score_vulnerabilite_moyen": 43.0,
+        "duree_moyenne_mois": 8.4,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "cohorte_enregistrement": "2025-T3",
+        "nb_beneficiaires": 3,
+        "nb_actifs": 1,
+        "nb_clotures": 2,
+        "score_vulnerabilite_moyen": 74.0,
+        "duree_moyenne_mois": 9.6,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone B - Zone urbaine",
+        "cohorte_enregistrement": "2026-T1",
+        "nb_beneficiaires": 2,
+        "nb_actifs": 2,
+        "nb_clotures": 0,
+        "score_vulnerabilite_moyen": 85.5,
+        "duree_moyenne_mois": 4.5,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "cohorte_enregistrement": "2022-T1",
+        "nb_beneficiaires": 2,
+        "nb_actifs": 0,
+        "nb_clotures": 2,
+        "score_vulnerabilite_moyen": 14.5,
+        "duree_moyenne_mois": 37.7,
+        "assistance_moyenne_usd": 15.0
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "cohorte_enregistrement": "2022-T2",
+        "nb_beneficiaires": 2,
+        "nb_actifs": 1,
+        "nb_clotures": 1,
+        "score_vulnerabilite_moyen": 8.5,
+        "duree_moyenne_mois": 40.0,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "cohorte_enregistrement": "2022-T3",
+        "nb_beneficiaires": 6,
+        "nb_actifs": 1,
+        "nb_clotures": 5,
+        "score_vulnerabilite_moyen": 17.0,
+        "duree_moyenne_mois": 32.4,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "cohorte_enregistrement": "2022-T4",
+        "nb_beneficiaires": 3,
+        "nb_actifs": 0,
+        "nb_clotures": 3,
+        "score_vulnerabilite_moyen": 49.0,
+        "duree_moyenne_mois": 24.3,
+        "assistance_moyenne_usd": 33.0
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "cohorte_enregistrement": "2023-T1",
+        "nb_beneficiaires": 6,
+        "nb_actifs": 2,
+        "nb_clotures": 4,
+        "score_vulnerabilite_moyen": 42.3,
+        "duree_moyenne_mois": 25.3,
+        "assistance_moyenne_usd": 4.0
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "cohorte_enregistrement": "2023-T2",
+        "nb_beneficiaires": 6,
+        "nb_actifs": 0,
+        "nb_clotures": 6,
+        "score_vulnerabilite_moyen": 45.8,
+        "duree_moyenne_mois": 17.3,
+        "assistance_moyenne_usd": 8.0
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "cohorte_enregistrement": "2023-T3",
+        "nb_beneficiaires": 7,
+        "nb_actifs": 1,
+        "nb_clotures": 6,
+        "score_vulnerabilite_moyen": 51.1,
+        "duree_moyenne_mois": 16.4,
+        "assistance_moyenne_usd": 25.0
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "cohorte_enregistrement": "2023-T4",
+        "nb_beneficiaires": 2,
+        "nb_actifs": 0,
+        "nb_clotures": 2,
+        "score_vulnerabilite_moyen": 73.5,
+        "duree_moyenne_mois": 5.8,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "cohorte_enregistrement": "2024-T1",
+        "nb_beneficiaires": 6,
+        "nb_actifs": 3,
+        "nb_clotures": 3,
+        "score_vulnerabilite_moyen": 37.0,
+        "duree_moyenne_mois": 21.6,
+        "assistance_moyenne_usd": 35.0
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "cohorte_enregistrement": "2024-T2",
+        "nb_beneficiaires": 7,
+        "nb_actifs": 1,
+        "nb_clotures": 6,
+        "score_vulnerabilite_moyen": 49.1,
+        "duree_moyenne_mois": 9.6,
+        "assistance_moyenne_usd": 10.0
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "cohorte_enregistrement": "2024-T3",
+        "nb_beneficiaires": 9,
+        "nb_actifs": 5,
+        "nb_clotures": 4,
+        "score_vulnerabilite_moyen": 32.6,
+        "duree_moyenne_mois": 19.0,
+        "assistance_moyenne_usd": 9.0
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "cohorte_enregistrement": "2024-T4",
+        "nb_beneficiaires": 6,
+        "nb_actifs": 2,
+        "nb_clotures": 4,
+        "score_vulnerabilite_moyen": 46.2,
+        "duree_moyenne_mois": 18.9,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "cohorte_enregistrement": "2025-T1",
+        "nb_beneficiaires": 3,
+        "nb_actifs": 1,
+        "nb_clotures": 2,
+        "score_vulnerabilite_moyen": 25.3,
+        "duree_moyenne_mois": 16.8,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "cohorte_enregistrement": "2025-T2",
+        "nb_beneficiaires": 5,
+        "nb_actifs": 3,
+        "nb_clotures": 2,
+        "score_vulnerabilite_moyen": 62.8,
+        "duree_moyenne_mois": 10.7,
+        "assistance_moyenne_usd": 10.0
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "cohorte_enregistrement": "2025-T3",
+        "nb_beneficiaires": 3,
+        "nb_actifs": 1,
+        "nb_clotures": 2,
+        "score_vulnerabilite_moyen": 74.3,
+        "duree_moyenne_mois": 9.6,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "cohorte_enregistrement": "2025-T4",
+        "nb_beneficiaires": 7,
+        "nb_actifs": 5,
+        "nb_clotures": 2,
+        "score_vulnerabilite_moyen": 62.0,
+        "duree_moyenne_mois": 7.6,
+        "assistance_moyenne_usd": 4.0
+      },
+      {
+        "zone_intervention": "Zone C - Camp de réfugiés",
+        "cohorte_enregistrement": "2026-T1",
+        "nb_beneficiaires": 4,
+        "nb_actifs": 4,
+        "nb_clotures": 0,
+        "score_vulnerabilite_moyen": 66.8,
+        "duree_moyenne_mois": 6.0,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "cohorte_enregistrement": "2022-T1",
+        "nb_beneficiaires": 2,
+        "nb_actifs": 0,
+        "nb_clotures": 2,
+        "score_vulnerabilite_moyen": 26.0,
+        "duree_moyenne_mois": 17.9,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "cohorte_enregistrement": "2022-T2",
+        "nb_beneficiaires": 3,
+        "nb_actifs": 1,
+        "nb_clotures": 2,
+        "score_vulnerabilite_moyen": 42.3,
+        "duree_moyenne_mois": 37.8,
+        "assistance_moyenne_usd": 25.0
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "cohorte_enregistrement": "2022-T3",
+        "nb_beneficiaires": 2,
+        "nb_actifs": 1,
+        "nb_clotures": 1,
+        "score_vulnerabilite_moyen": 43.5,
+        "duree_moyenne_mois": 33.6,
+        "assistance_moyenne_usd": 47.0
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "cohorte_enregistrement": "2022-T4",
+        "nb_beneficiaires": 2,
+        "nb_actifs": 0,
+        "nb_clotures": 2,
+        "score_vulnerabilite_moyen": 41.5,
+        "duree_moyenne_mois": 32.3,
+        "assistance_moyenne_usd": 37.0
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "cohorte_enregistrement": "2023-T1",
+        "nb_beneficiaires": 2,
+        "nb_actifs": 0,
+        "nb_clotures": 2,
+        "score_vulnerabilite_moyen": 55.0,
+        "duree_moyenne_mois": 21.9,
+        "assistance_moyenne_usd": 34.0
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "cohorte_enregistrement": "2023-T2",
+        "nb_beneficiaires": 2,
+        "nb_actifs": 1,
+        "nb_clotures": 1,
+        "score_vulnerabilite_moyen": 38.5,
+        "duree_moyenne_mois": 32.2,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "cohorte_enregistrement": "2023-T3",
+        "nb_beneficiaires": 8,
+        "nb_actifs": 1,
+        "nb_clotures": 7,
+        "score_vulnerabilite_moyen": 22.5,
+        "duree_moyenne_mois": 27.2,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "cohorte_enregistrement": "2023-T4",
+        "nb_beneficiaires": 2,
+        "nb_actifs": 1,
+        "nb_clotures": 1,
+        "score_vulnerabilite_moyen": 30.5,
+        "duree_moyenne_mois": 29.1,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "cohorte_enregistrement": "2024-T1",
+        "nb_beneficiaires": 3,
+        "nb_actifs": 0,
+        "nb_clotures": 3,
+        "score_vulnerabilite_moyen": 57.7,
+        "duree_moyenne_mois": 13.5,
+        "assistance_moyenne_usd": 30.0
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "cohorte_enregistrement": "2024-T2",
+        "nb_beneficiaires": 6,
+        "nb_actifs": 2,
+        "nb_clotures": 4,
+        "score_vulnerabilite_moyen": 48.3,
+        "duree_moyenne_mois": 16.4,
+        "assistance_moyenne_usd": 31.0
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "cohorte_enregistrement": "2024-T3",
+        "nb_beneficiaires": 5,
+        "nb_actifs": 2,
+        "nb_clotures": 3,
+        "score_vulnerabilite_moyen": 50.2,
+        "duree_moyenne_mois": 19.0,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "cohorte_enregistrement": "2024-T4",
+        "nb_beneficiaires": 1,
+        "nb_actifs": 1,
+        "nb_clotures": 0,
+        "score_vulnerabilite_moyen": 22.0,
+        "duree_moyenne_mois": 19.3,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "cohorte_enregistrement": "2025-T1",
+        "nb_beneficiaires": 4,
+        "nb_actifs": 2,
+        "nb_clotures": 2,
+        "score_vulnerabilite_moyen": 57.8,
+        "duree_moyenne_mois": 15.0,
+        "assistance_moyenne_usd": 16.0
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "cohorte_enregistrement": "2025-T2",
+        "nb_beneficiaires": 2,
+        "nb_actifs": 1,
+        "nb_clotures": 1,
+        "score_vulnerabilite_moyen": 70.0,
+        "duree_moyenne_mois": 9.1,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "cohorte_enregistrement": "2025-T3",
+        "nb_beneficiaires": 1,
+        "nb_actifs": 1,
+        "nb_clotures": 0,
+        "score_vulnerabilite_moyen": 43.0,
+        "duree_moyenne_mois": 12.0,
+        "assistance_moyenne_usd": 103.0
+      },
+      {
+        "zone_intervention": "Zone D - Zone rurale",
+        "cohorte_enregistrement": "2025-T4",
+        "nb_beneficiaires": 1,
+        "nb_actifs": 1,
+        "nb_clotures": 0,
+        "score_vulnerabilite_moyen": 56.0,
+        "duree_moyenne_mois": 9.0,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "cohorte_enregistrement": "2022-T1",
+        "nb_beneficiaires": 4,
+        "nb_actifs": 1,
+        "nb_clotures": 3,
+        "score_vulnerabilite_moyen": 41.8,
+        "duree_moyenne_mois": 27.2,
+        "assistance_moyenne_usd": 30.0
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "cohorte_enregistrement": "2022-T2",
+        "nb_beneficiaires": 5,
+        "nb_actifs": 1,
+        "nb_clotures": 4,
+        "score_vulnerabilite_moyen": 25.0,
+        "duree_moyenne_mois": 40.0,
+        "assistance_moyenne_usd": 12.0
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "cohorte_enregistrement": "2022-T3",
+        "nb_beneficiaires": 4,
+        "nb_actifs": 1,
+        "nb_clotures": 3,
+        "score_vulnerabilite_moyen": 57.3,
+        "duree_moyenne_mois": 26.3,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "cohorte_enregistrement": "2023-T1",
+        "nb_beneficiaires": 1,
+        "nb_actifs": 0,
+        "nb_clotures": 1,
+        "score_vulnerabilite_moyen": 5.0,
+        "duree_moyenne_mois": 24.3,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "cohorte_enregistrement": "2023-T2",
+        "nb_beneficiaires": 2,
+        "nb_actifs": 0,
+        "nb_clotures": 2,
+        "score_vulnerabilite_moyen": 65.5,
+        "duree_moyenne_mois": 24.4,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "cohorte_enregistrement": "2023-T3",
+        "nb_beneficiaires": 4,
+        "nb_actifs": 0,
+        "nb_clotures": 4,
+        "score_vulnerabilite_moyen": 49.0,
+        "duree_moyenne_mois": 20.1,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "cohorte_enregistrement": "2023-T4",
+        "nb_beneficiaires": 4,
+        "nb_actifs": 1,
+        "nb_clotures": 3,
+        "score_vulnerabilite_moyen": 52.3,
+        "duree_moyenne_mois": 18.5,
+        "assistance_moyenne_usd": 26.0
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "cohorte_enregistrement": "2024-T1",
+        "nb_beneficiaires": 1,
+        "nb_actifs": 0,
+        "nb_clotures": 1,
+        "score_vulnerabilite_moyen": 65.0,
+        "duree_moyenne_mois": 3.5,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "cohorte_enregistrement": "2024-T2",
+        "nb_beneficiaires": 5,
+        "nb_actifs": 0,
+        "nb_clotures": 5,
+        "score_vulnerabilite_moyen": 40.8,
+        "duree_moyenne_mois": 16.1,
+        "assistance_moyenne_usd": 11.0
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "cohorte_enregistrement": "2024-T3",
+        "nb_beneficiaires": 4,
+        "nb_actifs": 1,
+        "nb_clotures": 3,
+        "score_vulnerabilite_moyen": 40.0,
+        "duree_moyenne_mois": 17.2,
+        "assistance_moyenne_usd": 15.0
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "cohorte_enregistrement": "2024-T4",
+        "nb_beneficiaires": 4,
+        "nb_actifs": 2,
+        "nb_clotures": 2,
+        "score_vulnerabilite_moyen": 60.5,
+        "duree_moyenne_mois": 16.8,
+        "assistance_moyenne_usd": 12.0
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "cohorte_enregistrement": "2025-T1",
+        "nb_beneficiaires": 2,
+        "nb_actifs": 1,
+        "nb_clotures": 1,
+        "score_vulnerabilite_moyen": 55.5,
+        "duree_moyenne_mois": 14.9,
+        "assistance_moyenne_usd": 17.0
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "cohorte_enregistrement": "2025-T2",
+        "nb_beneficiaires": 3,
+        "nb_actifs": 2,
+        "nb_clotures": 1,
+        "score_vulnerabilite_moyen": 61.7,
+        "duree_moyenne_mois": 12.0,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "cohorte_enregistrement": "2025-T3",
+        "nb_beneficiaires": 4,
+        "nb_actifs": 3,
+        "nb_clotures": 1,
+        "score_vulnerabilite_moyen": 62.8,
+        "duree_moyenne_mois": 8.8,
+        "assistance_moyenne_usd": 0.0
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "cohorte_enregistrement": "2025-T4",
+        "nb_beneficiaires": 6,
+        "nb_actifs": 5,
+        "nb_clotures": 1,
+        "score_vulnerabilite_moyen": 47.7,
+        "duree_moyenne_mois": 7.4,
+        "assistance_moyenne_usd": 17.0
+      },
+      {
+        "zone_intervention": "Zone E - Zone frontalière",
+        "cohorte_enregistrement": "2026-T1",
+        "nb_beneficiaires": 2,
+        "nb_actifs": 2,
+        "nb_clotures": 0,
+        "score_vulnerabilite_moyen": 42.5,
+        "duree_moyenne_mois": 4.9,
+        "assistance_moyenne_usd": 25.0
+      }
+    ]
+  }
+}
